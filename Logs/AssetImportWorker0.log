@@ -1,0 +1,2210 @@
+Using pre-set license
+Built from '2022.3/staging' branch; Version is '2022.3.50f1 (c3db7f8bf9b1) revision 12835711'; Using compiler version '192829333'; Build Type 'Release'
+OS: 'Windows 11  (10.0.26100) 64bit CoreSingleLanguage' Language: 'ru' Physical Memory: 15724 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1, IsPro: 1
+
+COMMAND LINE ARGUMENTS:
+D:\Unity\2022.3.50f1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorker0
+-projectPath
+D:/Unity/projekts/2D_Platformer
+-logFile
+Logs/AssetImportWorker0.log
+-srvPort
+5159
+Successfully changed project path to: D:/Unity/projekts/2D_Platformer
+D:/Unity/projekts/2D_Platformer
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gfx=262144"
+Player connection [20636]  Target information:
+
+Player connection [20636]  * "[IP] 172.16.0.2 [Port] 0 [Flags] 2 [Guid] 3468695023 [EditorId] 3468695023 [Version] 1048832 [Id] WindowsEditor(7,Trickster) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [20636]  * "[IP] 192.168.0.83 [Port] 0 [Flags] 2 [Guid] 3468695023 [EditorId] 3468695023 [Version] 1048832 [Id] WindowsEditor(7,Trickster) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [20636] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [20636] Host joined alternative multi-casting on [225.0.0.222:34997]...
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+Refreshing native plugins compatible for Editor in 9.07 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 2022.3.50f1 (c3db7f8bf9b1)
+[Subsystems] Discovering subsystems at path D:/Unity/2022.3.50f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path D:/Unity/projekts/2D_Platformer/Assets
+GfxDevice: creating device client; threaded=0; jobified=0
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: AMD Radeon(TM) Graphics (ID=0x1638)
+    Vendor:   ATI
+    VRAM:     7862 MB
+    Driver:   30.0.14060.3003
+Initialize mono
+Mono path[0] = 'D:/Unity/2022.3.50f1/Editor/Data/Managed'
+Mono path[1] = 'D:/Unity/2022.3.50f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'D:/Unity/2022.3.50f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56536
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: D:/Unity/2022.3.50f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+Register platform support module: D:/Unity/2022.3.50f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.003449 seconds.
+- Loaded All Assemblies, in  0.306 seconds
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.278 seconds
+Domain Reload Profiling: 584ms
+	BeginReloadAssembly (90ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (0ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (1ms)
+	RebuildCommonClasses (30ms)
+	RebuildNativeTypeToScriptingClass (9ms)
+	initialDomainReloadingComplete (47ms)
+	LoadAllAssembliesAndSetupDomain (130ms)
+		LoadAssemblies (89ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (128ms)
+			TypeCache.Refresh (126ms)
+				TypeCache.ScanAssembly (114ms)
+			ScanForSourceGeneratedMonoScriptInfo (0ms)
+			ResolveRequiredComponents (1ms)
+	FinalizeReload (278ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (232ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (10ms)
+			SetLoadedEditorAssemblies (6ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (3ms)
+			ProcessInitializeOnLoadAttributes (161ms)
+			ProcessInitializeOnLoadMethodAttributes (52ms)
+			AfterProcessingInitializeOnLoad (0ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (0ms)
+========================================================================
+Worker process is ready to serve import requests
+Caller must complete domain reload
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.558 seconds
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.589 seconds
+Domain Reload Profiling: 1146ms
+	BeginReloadAssembly (136ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (5ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (24ms)
+	RebuildCommonClasses (30ms)
+	RebuildNativeTypeToScriptingClass (9ms)
+	initialDomainReloadingComplete (36ms)
+	LoadAllAssembliesAndSetupDomain (347ms)
+		LoadAssemblies (272ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (151ms)
+			TypeCache.Refresh (126ms)
+				TypeCache.ScanAssembly (112ms)
+			ScanForSourceGeneratedMonoScriptInfo (19ms)
+			ResolveRequiredComponents (5ms)
+	FinalizeReload (589ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (442ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (5ms)
+			SetLoadedEditorAssemblies (5ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (68ms)
+			ProcessInitializeOnLoadAttributes (325ms)
+			ProcessInitializeOnLoadMethodAttributes (37ms)
+			AfterProcessingInitializeOnLoad (2ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (7ms)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.05 seconds
+Refreshing native plugins compatible for Editor in 3.74 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 3992 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 38 unused Assets / (241.6 KB). Loaded Objects now: 4458.
+Memory consumption went from 140.9 MB to 140.7 MB.
+Total: 4.859500 ms (FindLiveObjects: 0.407000 ms CreateObjectMapping: 0.265500 ms MarkObjects: 3.975200 ms  DeleteObjects: 0.209800 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Import Request.
+  Time since last request: 2021357.416246 seconds.
+  path: Assets/Prefabs/Bandit.prefab
+  artifactKey: Guid(07567f8d76ba9d041bc302dc55c04186) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Prefabs/Bandit.prefab using Guid(07567f8d76ba9d041bc302dc55c04186) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '4d3aec8e97d36637b9cec98de5b46aa7') in 0.113179 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 43
+========================================================================
+Received Prepare
+Caller must complete domain reload
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in 13.389 seconds
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.745 seconds
+Domain Reload Profiling: 14135ms
+	BeginReloadAssembly (11039ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (10758ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (85ms)
+	RebuildCommonClasses (170ms)
+	RebuildNativeTypeToScriptingClass (16ms)
+	initialDomainReloadingComplete (34ms)
+	LoadAllAssembliesAndSetupDomain (2131ms)
+		LoadAssemblies (2266ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (22ms)
+			TypeCache.Refresh (10ms)
+				TypeCache.ScanAssembly (0ms)
+			ScanForSourceGeneratedMonoScriptInfo (0ms)
+			ResolveRequiredComponents (10ms)
+	FinalizeReload (746ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (516ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (8ms)
+			SetLoadedEditorAssemblies (5ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (81ms)
+			ProcessInitializeOnLoadAttributes (375ms)
+			ProcessInitializeOnLoadMethodAttributes (43ms)
+			AfterProcessingInitializeOnLoad (3ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (17ms)
+Refreshing native plugins compatible for Editor in 4.89 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 3985 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 25 unused Assets / (213.9 KB). Loaded Objects now: 4471.
+Memory consumption went from 144.1 MB to 143.9 MB.
+Total: 6.380200 ms (FindLiveObjects: 0.499800 ms CreateObjectMapping: 0.163000 ms MarkObjects: 5.461500 ms  DeleteObjects: 0.255000 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Prepare
+Caller must complete domain reload
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.571 seconds
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.946 seconds
+Domain Reload Profiling: 1517ms
+	BeginReloadAssembly (217ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (24ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (59ms)
+	RebuildCommonClasses (30ms)
+	RebuildNativeTypeToScriptingClass (10ms)
+	initialDomainReloadingComplete (26ms)
+	LoadAllAssembliesAndSetupDomain (287ms)
+		LoadAssemblies (347ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (39ms)
+			TypeCache.Refresh (15ms)
+				TypeCache.ScanAssembly (4ms)
+			ScanForSourceGeneratedMonoScriptInfo (14ms)
+			ResolveRequiredComponents (8ms)
+	FinalizeReload (946ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (356ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (5ms)
+			SetLoadedEditorAssemblies (4ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (60ms)
+			ProcessInitializeOnLoadAttributes (255ms)
+			ProcessInitializeOnLoadMethodAttributes (29ms)
+			AfterProcessingInitializeOnLoad (2ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (12ms)
+Refreshing native plugins compatible for Editor in 3.33 ms, found 7 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 4141 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 33 unused Assets / (0.5 MB). Loaded Objects now: 4622.
+Memory consumption went from 149.3 MB to 148.8 MB.
+Total: 3.848400 ms (FindLiveObjects: 0.258700 ms CreateObjectMapping: 0.132000 ms MarkObjects: 3.098700 ms  DeleteObjects: 0.358100 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:scripting/monoscript/fileName/WEBMRecorderSettingsEditor.cs: 5559c87f45d3b65fac8d5ac4ef5e81c8 -> 
+  custom:scripting/monoscript/fileName/UIElementHelper.cs: 9f9438adfe3361012ea6280d4cdb2df4 -> 
+  custom:scripting/monoscript/fileName/AOVCameraInput.cs: c23c8ce885672bc57e25263b3efd067a -> 
+  custom:scripting/monoscript/fileName/BaseTextureRecorder.cs: 90647cc400823b41df847a6cbfc29026 -> 
+  custom:scripting/monoscript/fileName/Recorder.cs: a7e319d512627774f8215ba0b76f0bcb -> 
+  custom:scripting/monoscript/fileName/AudioRecorder.cs: 89550121570f22445b4a1b28daea3cf9 -> 
+  custom:scripting/monoscript/fileName/PanelSplitter.cs: 5ff6c6e385b6b12ca322a9c92ac6f371 -> 
+  custom:scripting/monoscript/fileName/ImageRecorderSettings.cs: a7ab05fac9382c03607c40fe73956ed6 -> 
+  custom:scripting/monoscript/fileName/RecorderClip.cs: 897017f45cb3c30f306724d1fa17a8fe -> 
+  custom:scripting/monoscript/fileName/GIFRecorderSettings.cs: 979f88ae1e7731daed242ab2fdebbc0e -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:scripting/monoscript/fileName/MovieRecorder.cs: 024785cf83e1399f425b2aa115d22e2b -> 
+  custom:scripting/monoscript/fileName/RecorderControllerSettingsPresetEditor.cs: 49aed206ae65ed5ac6b420f7104cd52d -> 
+  custom:scripting/monoscript/fileName/AudioInput.cs: 499e96d8f0b35d362bd956c0975bb873 -> 
+  custom:scripting/monoscript/fileName/WEBMRecorderSettings.cs: c176c43abbe456aeea55c2aef862801b -> 
+  custom:scripting/monoscript/fileName/RecorderControllerSettingsPreset.cs: 78b391c1384ac60213ef58d50e78d553 -> 
+  custom:scripting/monoscript/fileName/GameViewInputSettings.cs: a7ae22123f532f5bbcb39c654c998b57 -> 
+  custom:scripting/monoscript/fileName/GameViewInputPropertyDrawer.cs: ae2c8a99c5e33d3d1ffc8232415130e8 -> 
+  custom:scripting/monoscript/fileName/Camera360Input.cs: dc473b118c57e0734b0cd3476e333c06 -> 
+  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
+  custom:scripting/monoscript/fileName/RecorderPreferencesSettingsProvider.cs: d92d314b87f7c2170e267636ebf38224 -> 
+  custom:scripting/monoscript/fileName/RecorderBindings.cs: ac25db5b587307cfea909607f62e5641 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:scripting/monoscript/fileName/GIFWrapper.cs: 6ef8898a12699129e8f81f06a649cad1 -> 
+  custom:scripting/monoscript/fileName/SceneHook.cs: 80fa8928b499d44515dd60e0bc895128 -> 
+  custom:scripting/monoscript/fileName/AnimationInput.cs: e810137278708a698c5ccddaeb1a1e64 -> 
+  custom:scripting/monoscript/fileName/OutputResolutionPropertyDrawer.cs: 0e33ffdf424417a2e685685cfc04d4b1 -> 
+  custom:scripting/monoscript/fileName/EnumHelper.cs: 117b5609cc2a1ae41785cd0c8767815f -> 
+  custom:scripting/monoscript/fileName/OutputPath.cs: ee51fcffcd8929d224a5e3fb152d5f62 -> 
+  custom:scripting/monoscript/fileName/FileNameGeneratorDrawer.cs: a3ea71dec141084df9b7ffa19c11e2cb -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:scripting/monoscript/fileName/RecorderPreferencesWindowGUIScope.cs: 7a2eba6fcb6829ea8b200991a02c9c06 -> 
+  custom:scripting/monoscript/fileName/AspectRatio.cs: 18e3efa554f8258b676d4de53e38b642 -> 
+  custom:scripting/monoscript/fileName/CameraInputSettings.cs: 6738f6dd994f658d2cbf6f5f3ba05a0e -> 
+  custom:scripting/monoscript/fileName/RefHandle.cs: 90647cc400823b41df847a6cbfc29026 -> 
+  custom:scripting/monoscript/fileName/CameraCapture.cs: c6dcba1380d9a4fa09f4e36182a45a73 -> 
+  custom:scripting/monoscript/fileName/RecorderControllerSettings.cs: 989e0caa64af9b76551d4ff6bd15f598 -> 
+  custom:scripting/monoscript/fileName/TargetedPropertyDrawer.cs: 90647cc400823b41df847a6cbfc29026 -> 
+  custom:scripting/monoscript/fileName/MovieRecorderSettings.cs: 02a667a67b113b1f65e3fcadcc882513 -> 
+  custom:scripting/monoscript/fileName/RenderTextureInputSettings.cs: ebca820667a63031a7597db85d26451a -> 
+  custom:scripting/monoscript/fileName/ImageRecorderEditor.cs: d3134ae4c1dfd8e056bace11130b7692 -> 
+  custom:scripting/monoscript/fileName/ProResEncoderSettings.cs: 4aca03881946a7fe9acacf199434009e -> 
+  custom:scripting/monoscript/fileName/_FrameRequestComponent.cs: b34f171daaafc65da55ea68e2ed89f2b -> 
+  custom:scripting/monoscript/fileName/RenderTextureInput.cs: 5dea77837ae3c82bb14643cd82dc06dc -> 
+  custom:scripting/monoscript/fileName/RecorderAnalytics.cs: 0fa40093f6ac3fe75e92d746d563e5ee -> 
+  custom:scripting/monoscript/fileName/MP4RecorderSettingsEditor.cs: 68a64b16a7961d71fa7286fd1f782e9b -> 
+  custom:scripting/monoscript/fileName/RecorderBindingsEditor.cs: f7451a0e1cea6404b2976d2b2c42e273 -> 
+  custom:scripting/monoscript/fileName/BaseRenderTextureInput.cs: 5dc13661a5a0dca5d09ca211933a44e2 -> 
+  custom:scripting/monoscript/fileName/StatusBarHelper.cs: da04a6ed046f8a62f416d5d3ea415bef -> 
+  custom:scripting/precompiled-assembly-types:Unity.Recorder: bd5378c99f6216e06dd6e2c2a60a86a4 -> 
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:scripting/monoscript/fileName/Camera360InputSettings.cs: 3d5eaf1cb3a9df6f9d1d52f3c3018c46 -> 
+  custom:scripting/monoscript/fileName/PNGRecorderSettingsEditor.cs: 4970e6657bb34f7efc2c7d8168c7358b -> 
+  custom:scripting/monoscript/fileName/ImageHeightSelector.cs: d1a7972bf1d79d90f09ab23c718afe39 -> 
+  custom:scripting/monoscript/fileName/AnimationInputSettings.cs: d64a99ebbd13660e9264cb4111ab9832 -> 
+  custom:scripting/monoscript/fileName/MP4RecorderSettings.cs: 551f5535c05b86d6ee91684eced14987 -> 
+  custom:scripting/monoscript/fileName/RecorderPreferencesSettings.cs: 761b0a55fc5e50239a1d0c4bfc968274 -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:scripting/monoscript/fileName/RecorderSettingsPrefsEditor.cs: ba9e697f1d269c2c960a41bc543fa408 -> 
+  custom:scripting/monoscript/fileName/ProResWrapper.cs: 712515ef615766c98115c6a20d85d6c8 -> 
+  custom:scripting/monoscript/fileName/RecordModePropertyDrawer.cs: 165332db07362bbcab2d8dc6d1e1dfda -> 
+  custom:scripting/monoscript/fileName/ImageInputSettings.cs: 98a2aedd167d40f01804b04845eeaf15 -> 
+  custom:scripting/monoscript/fileName/SerializableObjHelper.cs: f19f181f3f05e8e393225dd7030fb66a -> 
+  custom:scripting/monoscript/fileName/InputPropertyDrawer.cs: 90647cc400823b41df847a6cbfc29026 -> 
+  custom:scripting/monoscript/fileName/AudioInputSettings.cs: a2c930fca1dd5e27705fbacf39727bb4 -> 
+  custom:scripting/monoscript/fileName/InputSettings.cs: 35c56ce5488c6b464726305dcbd33b3d -> 
+  custom:scripting/monoscript/fileName/RecorderEditor.cs: 736e59ba52eea987abc47f36a836e575 -> 
+  custom:scripting/monoscript/fileName/AudioRecorderSettings.cs: 0b00f2c93558486cc61a06f270f43fea -> 
+  custom:scripting/monoscript/fileName/RecordersInventory.cs: fb714c8df18f9b7fc7f3361f604ae3dc -> 
+  custom:scripting/monoscript/fileName/BaseFCRecorderSettings.cs: fab928553cedb8703ac192d6cf7b6294 -> 
+  custom:scripting/monoscript/fileName/AOVRecorderSettings.cs: cdc731153cd2f1f739300a28ea6a6608 -> 
+  custom:scripting/monoscript/fileName/EXRCompressionTypeDrawer.cs: 301cb614ecf84a4dab346c5f76ea2016 -> 
+  custom:scripting/monoscript/fileName/AOVRecorder.cs: c53e83f1863b3ea80b6df3885cdb8c82 -> 
+  custom:scripting/monoscript/fileName/IEncoderSettings.cs: c7d04fadacf538db841606cc656ae724 -> 
+  custom:scripting/monoscript/fileName/ShutterProfileTypePropertyDrawer.cs: 18a32c647eca27716eabcb5a44f00e32 -> 
+  custom:scripting/monoscript/fileName/MovieRecorderEditor.cs: eb00ddb8a76b8dfb7c88b7826a49d38b -> 
+  custom:scripting/monoscript/fileName/RenderTextureInputSettingsPropertyDrawer.cs: 809602b52454cd1e6229756218a8f453 -> 
+  custom:scripting/monoscript/fileName/RecorderPlayableBehaviour.cs: 80165a21f4cd0dda690f708a19d389bd -> 
+  custom:scripting/monoscript/fileName/GifEncoderSettingsPropertyDrawer.cs: b36c9a7eaaefccda514b23d7e14761ca -> 
+  custom:scripting/monoscript/fileName/PNGRecorder.cs: 08fd40f88cb6b18c96882f263639f57d -> 
+  custom:scripting/monoscript/fileName/CameraInputSettingsPropertyDrawer.cs: 91928abf1abf88be098cb088d896aec5 -> 
+  custom:scripting/monoscript/fileName/AudioRecorderEditor.cs: 565168dec291afe3fa470657cfc2c123 -> 
+  custom:scripting/monoscript/fileName/AOVRecorderEditor.cs: 5ca53ccd6d7645709639507726114395 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:scripting/monoscript/fileName/RecordingSession.cs: f3ad08157c278a036224ca395f350890 -> 
+  custom:scripting/monoscript/fileName/GameViewSize.cs: f6128a6515fcafce6db32fcdfa107254 -> 
+  custom:scripting/monoscript/fileName/UnityHelpers.cs: b3e077029b574be508585124a9d839ef -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:scripting/monoscript/fileName/GIFRecorder.cs: c00ece885699fb9084deaccd3eb27518 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:scripting/monoscript/fileName/EXRRecorder.cs: 3f576ce8ddd959d51a4d7ba1999ecdbb -> 
+  custom:scripting/monoscript/fileName/RenderTextureSampler.cs: 1a7b9abab9548e1054dc40d6e2fa0270 -> 
+  custom:scripting/monoscript/fileName/GifEncoder.cs: 40f336d5c5042a8a04556b4c5804a538 -> 
+  custom:scripting/monoscript/fileName/WEBMRecorder.cs: 391b6b920cfbc02401ea522620320c93 -> 
+  custom:scripting/monoscript/fileName/GenericRecorder.cs: 90647cc400823b41df847a6cbfc29026 -> 
+  custom:scripting/monoscript/fileName/ImageInputSelector.cs: f55822da877594150873922341be92b6 -> 
+  custom:scripting/monoscript/fileName/AnimationRecorderSettingsEditor.cs: db1294bf3d48be44b6e4b2f2cc100b02 -> 
+  custom:scripting/monoscript/fileName/RecorderTrack.cs: fac9638ece7eb7daaa1302fa170613fd -> 
+  custom:scripting/monoscript/fileName/InputSettingsSelector.cs: 499a4ec92267406782b5c4f3472d53b9 -> 
+  custom:scripting/monoscript/fileName/FileNameGenerator.cs: 5c8b6eb5291c3311189e0dfadac99363 -> 
+  custom:scripting/monoscript/fileName/RecorderItem.cs: b62d2fcb9547a248575727d8a1646db8 -> 
+  custom:scripting/monoscript/fileName/TextureFlipper.cs: 825b503b2ddab9cbd8ebbf3038075092 -> 
+  custom:scripting/monoscript/fileName/AccumulationSettings.cs: fb962f0c2333934b681b167574f5e1cd -> 
+  custom:scripting/monoscript/fileName/Camera360InputPropertyDrawer.cs: af647a2fe91bec98139246321cac865d -> 
+  custom:scripting/monoscript/fileName/RecorderClipEditor.cs: 947ad5ff1f968d7fc40767d187070964 -> 
+  custom:scripting/monoscript/fileName/EXRRecorderSettingsEditor.cs: c520a04c5f01331f2c8800e289ef6d6f -> 
+  custom:scripting/monoscript/fileName/CoreEncoder.cs: dfaed86e82ad12e6a2b6740a0fb35820 -> 
+  custom:scripting/monoscript/fileName/PNGRecorderSettings.cs: 79a421225358808ff14dd88c0355d1b6 -> 
+  custom:scripting/monoscript/fileName/AspectRatioPropertyDrawer.cs: 9f18568574138839573389bde3e660a7 -> 
+  custom:scripting/monoscript/fileName/ProResEncoder.cs: b375bf2d41e3d89081c3f2d1a0823bf3 -> 
+  custom:scripting/monoscript/fileName/CameraInput.cs: bf7e0df3caf9e500f6d1c98c99e165ba -> 
+  custom:scripting/monoscript/fileName/RecorderSettings.cs: bc3ef26ac157af28e5460886c0d5ef2e -> 
+  custom:scripting/monoscript/fileName/RecorderClipTimelineEditor.cs: 2995d9f50ebc9245c6e9bd75c56415fb -> 
+  custom:scripting/monoscript/fileName/EncoderSettingsAttribute.cs: 8352396dc11cff58c65c429fdb4fc67e -> 
+  custom:scripting/monoscript/fileName/MP4Recorder.cs: af531c4e1f6d23547da08837eb16b729 -> 
+  custom:scripting/monoscript/fileName/EncoderTypeUtilities.cs: a12c4c78a6cd4fb6b93180d59ad77be8 -> 
+  custom:scripting/monoscript/fileName/PooledBufferAsyncGPUReadback.cs: 2a4e50c5dda177306c9ec935763c4378 -> 
+  custom:scripting/monoscript/fileName/AnimationRecorder.cs: f749a4250195b5467bbf05e3a976b59f -> 
+  custom:scripting/precompiled-assembly-types:Unity.Recorder.Base: 3fec19fdf10e3518c41e41a932f2042f -> 
+  custom:scripting/monoscript/fileName/AnimationRecorderSettings.cs: 5cfb1544a40f93fe0ea879bb1361c877 -> 
+  custom:scripting/monoscript/fileName/RenderTextureSamplerSettings.cs: 68adab84706346f2ecbdfd649ca9cf61 -> 
+  custom:scripting/monoscript/fileName/RecordingContext.cs: af9af1e8b283703482ba133924b5585a -> 
+  custom:scripting/monoscript/fileName/RecorderSelector.cs: c3cd2caacd181d6eff54dc260c4a1ffb -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:scripting/monoscript/fileName/RecorderInput.cs: 88fd8d8fd71b34ed7298a01f6c2d2e40 -> 
+  custom:scripting/monoscript/fileName/RenderTextureSamplerPropertyDrawer.cs: b541817d9cc9b1341d2ddfa8823b718d -> 
+  custom:scripting/monoscript/fileName/RecorderSettingsAttribute.cs: ddd228b25da7ba2ac10d13e1efacc875 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/OutputPathDrawer.cs: cffc34c1be094e6caeb13ff3b26ca679 -> 
+  custom:scripting/monoscript/fileName/EditorVersionsHelper.cs: 3ad9098caeeff0295dba8c0911f5333a -> 
+  custom:scripting/monoscript/fileName/SettingAsset.cs: 7c3790954696ae83d71055079b387931 -> 
+  custom:scripting/monoscript/fileName/OutputResolution.cs: 31c632d97e9a69bcc2ef10f6feb5bf62 -> 
+  custom:scripting/monoscript/fileName/AccumulationSettingsPropertyDrawer.cs: bfc920db0de3c29c2967e88aac1c1027 -> 
+  custom:scripting/monoscript/fileName/AnimationInputSettingsPropertyDrawer.cs: ebe1771fecebe7a93badf6354f59c990 -> 
+  custom:scripting/monoscript/fileName/CoreEncoderSettings.cs: 2b5db1db3c1fa7de4175a7e143de3ce5 -> 
+  custom:scripting/monoscript/fileName/VisualListItem.cs: 90647cc400823b41df847a6cbfc29026 -> 
+  custom:scripting/monoscript/fileName/FrameRateProperyDrawer.cs: c478c798f5354f66af45b380be0629f9 -> 
+  custom:scripting/monoscript/fileName/InputSettingsSelectorDrawer.cs: bca46dd5b59e2f574c94bef4cdb878fb -> 
+  custom:scripting/monoscript/fileName/RecorderWindow.cs: 553a30d64d5ef1dcad6b00b4eeeb3829 -> 
+  custom:scripting/monoscript/fileName/AOVCameraInputSettings.cs: 4d2fdf1142ce53d73cb43d39944ba516 -> 
+  custom:scripting/monoscript/fileName/EnumProperyDrawer.cs: 90647cc400823b41df847a6cbfc29026 -> 
+  custom:scripting/monoscript/fileName/AOVImageInputSelector.cs: b741d8d3a7cbb503c5bdf23d7e6792db -> 
+  custom:scripting/monoscript/fileName/CoreEncoderSettingsPropertyDrawer.cs: c8bdf3420d844fd4604c0d0cf3815355 -> 
+  custom:scripting/monoscript/fileName/GifEncoderSettings.cs: 812ca6afdf48b830953d76adab9d4030 -> 
+  custom:scripting/monoscript/fileName/GIFRecorderSettingsEditor.cs: 4d0f46bcf58d188895fabae5334995ae -> 
+  custom:scripting/monoscript/fileName/IEncoder.cs: 007c2ef621b0d92b5a7a6bae91d26090 -> 
+  custom:scripting/monoscript/fileName/RecorderOptions.cs: 74782d297e80d8f56c0e05a7cde4e51d -> 
+  custom:scripting/precompiled-assembly-types:Unity.Recorder.Editor: cd22b836ef1ca10e7d8c91c9be46b4bf -> 
+  custom:scripting/monoscript/fileName/ProResEncoderSettingsPropertyDrawer.cs: 68c25e6d4459336217d4b9e22eb707b4 -> 
+  custom:scripting/monoscript/fileName/ImageRecorder.cs: b804c29bfc59a61db184c1d275fe4101 -> 
+  custom:scripting/monoscript/fileName/EditableLabel.cs: 4f8fa2c6092744ed6607a411e3f617c0 -> 
+  custom:scripting/monoscript/fileName/GameViewInput.cs: 596e7ffa2d11b2002176644af3247ea6 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/SerializedDictionnary.cs: 90647cc400823b41df847a6cbfc29026 -> 
+  custom:scripting/monoscript/fileName/HammersleySequence.cs: b06601f044912976f668045b7d4c79a8 -> 
+  custom:scripting/monoscript/fileName/_RecorderComponent.cs: 8c268d1df4e18643d83ea9c6eeba2d9f -> 
+  custom:scripting/monoscript/fileName/IAccumulation.cs: 38dee62d444423165276e3254554d005 -> 
+  custom:scripting/monoscript/fileName/RecorderController.cs: 5760bd2995080b8d0d9d9e88ab8933c6 -> 
+  custom:scripting/monoscript/fileName/EXRRecorderSettings.cs: bf113df492cb5b25e11ec144a73c2f74 -> 
+========================================================================
+Received Prepare
+Caller must complete domain reload
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.368 seconds
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.936 seconds
+Domain Reload Profiling: 1305ms
+	BeginReloadAssembly (131ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (10ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (30ms)
+	RebuildCommonClasses (26ms)
+	RebuildNativeTypeToScriptingClass (9ms)
+	initialDomainReloadingComplete (22ms)
+	LoadAllAssembliesAndSetupDomain (180ms)
+		LoadAssemblies (235ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (11ms)
+			TypeCache.Refresh (5ms)
+				TypeCache.ScanAssembly (0ms)
+			ScanForSourceGeneratedMonoScriptInfo (0ms)
+			ResolveRequiredComponents (5ms)
+	FinalizeReload (937ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (440ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (5ms)
+			SetLoadedEditorAssemblies (4ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (58ms)
+			ProcessInitializeOnLoadAttributes (318ms)
+			ProcessInitializeOnLoadMethodAttributes (52ms)
+			AfterProcessingInitializeOnLoad (3ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (20ms)
+Refreshing native plugins compatible for Editor in 3.36 ms, found 7 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 4141 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 33 unused Assets / (0.5 MB). Loaded Objects now: 4626.
+Memory consumption went from 149.4 MB to 148.8 MB.
+Total: 2.932300 ms (FindLiveObjects: 0.255500 ms CreateObjectMapping: 0.101000 ms MarkObjects: 2.293800 ms  DeleteObjects: 0.281200 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:scripting/monoscript/fileName/WEBMRecorderSettingsEditor.cs: 5559c87f45d3b65fac8d5ac4ef5e81c8 -> 
+  custom:scripting/monoscript/fileName/UIElementHelper.cs: 9f9438adfe3361012ea6280d4cdb2df4 -> 
+  custom:scripting/monoscript/fileName/AOVCameraInput.cs: c23c8ce885672bc57e25263b3efd067a -> 
+  custom:scripting/monoscript/fileName/BaseTextureRecorder.cs: 90647cc400823b41df847a6cbfc29026 -> 
+  custom:scripting/monoscript/fileName/Recorder.cs: a7e319d512627774f8215ba0b76f0bcb -> 
+  custom:scripting/monoscript/fileName/AudioRecorder.cs: 89550121570f22445b4a1b28daea3cf9 -> 
+  custom:scripting/monoscript/fileName/PanelSplitter.cs: 5ff6c6e385b6b12ca322a9c92ac6f371 -> 
+  custom:scripting/monoscript/fileName/ImageRecorderSettings.cs: a7ab05fac9382c03607c40fe73956ed6 -> 
+  custom:scripting/monoscript/fileName/RecorderClip.cs: 897017f45cb3c30f306724d1fa17a8fe -> 
+  custom:scripting/monoscript/fileName/GIFRecorderSettings.cs: 979f88ae1e7731daed242ab2fdebbc0e -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:scripting/monoscript/fileName/MovieRecorder.cs: 024785cf83e1399f425b2aa115d22e2b -> 
+  custom:scripting/monoscript/fileName/RecorderControllerSettingsPresetEditor.cs: 49aed206ae65ed5ac6b420f7104cd52d -> 
+  custom:scripting/monoscript/fileName/AudioInput.cs: 499e96d8f0b35d362bd956c0975bb873 -> 
+  custom:scripting/monoscript/fileName/WEBMRecorderSettings.cs: c176c43abbe456aeea55c2aef862801b -> 
+  custom:scripting/monoscript/fileName/RecorderControllerSettingsPreset.cs: 78b391c1384ac60213ef58d50e78d553 -> 
+  custom:scripting/monoscript/fileName/GameViewInputSettings.cs: a7ae22123f532f5bbcb39c654c998b57 -> 
+  custom:scripting/monoscript/fileName/GameViewInputPropertyDrawer.cs: ae2c8a99c5e33d3d1ffc8232415130e8 -> 
+  custom:scripting/monoscript/fileName/Camera360Input.cs: dc473b118c57e0734b0cd3476e333c06 -> 
+  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
+  custom:scripting/monoscript/fileName/RecorderPreferencesSettingsProvider.cs: d92d314b87f7c2170e267636ebf38224 -> 
+  custom:scripting/monoscript/fileName/RecorderBindings.cs: ac25db5b587307cfea909607f62e5641 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:scripting/monoscript/fileName/GIFWrapper.cs: 6ef8898a12699129e8f81f06a649cad1 -> 
+  custom:scripting/monoscript/fileName/SceneHook.cs: 80fa8928b499d44515dd60e0bc895128 -> 
+  custom:scripting/monoscript/fileName/AnimationInput.cs: e810137278708a698c5ccddaeb1a1e64 -> 
+  custom:scripting/monoscript/fileName/OutputResolutionPropertyDrawer.cs: 0e33ffdf424417a2e685685cfc04d4b1 -> 
+  custom:scripting/monoscript/fileName/EnumHelper.cs: 117b5609cc2a1ae41785cd0c8767815f -> 
+  custom:scripting/monoscript/fileName/OutputPath.cs: ee51fcffcd8929d224a5e3fb152d5f62 -> 
+  custom:scripting/monoscript/fileName/FileNameGeneratorDrawer.cs: a3ea71dec141084df9b7ffa19c11e2cb -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:scripting/monoscript/fileName/RecorderPreferencesWindowGUIScope.cs: 7a2eba6fcb6829ea8b200991a02c9c06 -> 
+  custom:scripting/monoscript/fileName/AspectRatio.cs: 18e3efa554f8258b676d4de53e38b642 -> 
+  custom:scripting/monoscript/fileName/CameraInputSettings.cs: 6738f6dd994f658d2cbf6f5f3ba05a0e -> 
+  custom:scripting/monoscript/fileName/RefHandle.cs: 90647cc400823b41df847a6cbfc29026 -> 
+  custom:scripting/monoscript/fileName/CameraCapture.cs: c6dcba1380d9a4fa09f4e36182a45a73 -> 
+  custom:scripting/monoscript/fileName/RecorderControllerSettings.cs: 989e0caa64af9b76551d4ff6bd15f598 -> 
+  custom:scripting/monoscript/fileName/TargetedPropertyDrawer.cs: 90647cc400823b41df847a6cbfc29026 -> 
+  custom:scripting/monoscript/fileName/MovieRecorderSettings.cs: 02a667a67b113b1f65e3fcadcc882513 -> 
+  custom:scripting/monoscript/fileName/RenderTextureInputSettings.cs: ebca820667a63031a7597db85d26451a -> 
+  custom:scripting/monoscript/fileName/ImageRecorderEditor.cs: d3134ae4c1dfd8e056bace11130b7692 -> 
+  custom:scripting/monoscript/fileName/ProResEncoderSettings.cs: 4aca03881946a7fe9acacf199434009e -> 
+  custom:scripting/monoscript/fileName/_FrameRequestComponent.cs: b34f171daaafc65da55ea68e2ed89f2b -> 
+  custom:scripting/monoscript/fileName/RenderTextureInput.cs: 5dea77837ae3c82bb14643cd82dc06dc -> 
+  custom:scripting/monoscript/fileName/RecorderAnalytics.cs: 0fa40093f6ac3fe75e92d746d563e5ee -> 
+  custom:scripting/monoscript/fileName/MP4RecorderSettingsEditor.cs: 68a64b16a7961d71fa7286fd1f782e9b -> 
+  custom:scripting/monoscript/fileName/RecorderBindingsEditor.cs: f7451a0e1cea6404b2976d2b2c42e273 -> 
+  custom:scripting/monoscript/fileName/BaseRenderTextureInput.cs: 5dc13661a5a0dca5d09ca211933a44e2 -> 
+  custom:scripting/monoscript/fileName/StatusBarHelper.cs: da04a6ed046f8a62f416d5d3ea415bef -> 
+  custom:scripting/precompiled-assembly-types:Unity.Recorder: bd5378c99f6216e06dd6e2c2a60a86a4 -> 
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:scripting/monoscript/fileName/Camera360InputSettings.cs: 3d5eaf1cb3a9df6f9d1d52f3c3018c46 -> 
+  custom:scripting/monoscript/fileName/PNGRecorderSettingsEditor.cs: 4970e6657bb34f7efc2c7d8168c7358b -> 
+  custom:scripting/monoscript/fileName/ImageHeightSelector.cs: d1a7972bf1d79d90f09ab23c718afe39 -> 
+  custom:scripting/monoscript/fileName/AnimationInputSettings.cs: d64a99ebbd13660e9264cb4111ab9832 -> 
+  custom:scripting/monoscript/fileName/MP4RecorderSettings.cs: 551f5535c05b86d6ee91684eced14987 -> 
+  custom:scripting/monoscript/fileName/RecorderPreferencesSettings.cs: 761b0a55fc5e50239a1d0c4bfc968274 -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:scripting/monoscript/fileName/RecorderSettingsPrefsEditor.cs: ba9e697f1d269c2c960a41bc543fa408 -> 
+  custom:scripting/monoscript/fileName/ProResWrapper.cs: 712515ef615766c98115c6a20d85d6c8 -> 
+  custom:scripting/monoscript/fileName/RecordModePropertyDrawer.cs: 165332db07362bbcab2d8dc6d1e1dfda -> 
+  custom:scripting/monoscript/fileName/ImageInputSettings.cs: 98a2aedd167d40f01804b04845eeaf15 -> 
+  custom:scripting/monoscript/fileName/SerializableObjHelper.cs: f19f181f3f05e8e393225dd7030fb66a -> 
+  custom:scripting/monoscript/fileName/InputPropertyDrawer.cs: 90647cc400823b41df847a6cbfc29026 -> 
+  custom:scripting/monoscript/fileName/AudioInputSettings.cs: a2c930fca1dd5e27705fbacf39727bb4 -> 
+  custom:scripting/monoscript/fileName/InputSettings.cs: 35c56ce5488c6b464726305dcbd33b3d -> 
+  custom:scripting/monoscript/fileName/RecorderEditor.cs: 736e59ba52eea987abc47f36a836e575 -> 
+  custom:scripting/monoscript/fileName/AudioRecorderSettings.cs: 0b00f2c93558486cc61a06f270f43fea -> 
+  custom:scripting/monoscript/fileName/RecordersInventory.cs: fb714c8df18f9b7fc7f3361f604ae3dc -> 
+  custom:scripting/monoscript/fileName/BaseFCRecorderSettings.cs: fab928553cedb8703ac192d6cf7b6294 -> 
+  custom:scripting/monoscript/fileName/AOVRecorderSettings.cs: cdc731153cd2f1f739300a28ea6a6608 -> 
+  custom:scripting/monoscript/fileName/EXRCompressionTypeDrawer.cs: 301cb614ecf84a4dab346c5f76ea2016 -> 
+  custom:scripting/monoscript/fileName/AOVRecorder.cs: c53e83f1863b3ea80b6df3885cdb8c82 -> 
+  custom:scripting/monoscript/fileName/IEncoderSettings.cs: c7d04fadacf538db841606cc656ae724 -> 
+  custom:scripting/monoscript/fileName/ShutterProfileTypePropertyDrawer.cs: 18a32c647eca27716eabcb5a44f00e32 -> 
+  custom:scripting/monoscript/fileName/MovieRecorderEditor.cs: eb00ddb8a76b8dfb7c88b7826a49d38b -> 
+  custom:scripting/monoscript/fileName/RenderTextureInputSettingsPropertyDrawer.cs: 809602b52454cd1e6229756218a8f453 -> 
+  custom:scripting/monoscript/fileName/RecorderPlayableBehaviour.cs: 80165a21f4cd0dda690f708a19d389bd -> 
+  custom:scripting/monoscript/fileName/GifEncoderSettingsPropertyDrawer.cs: b36c9a7eaaefccda514b23d7e14761ca -> 
+  custom:scripting/monoscript/fileName/PNGRecorder.cs: 08fd40f88cb6b18c96882f263639f57d -> 
+  custom:scripting/monoscript/fileName/CameraInputSettingsPropertyDrawer.cs: 91928abf1abf88be098cb088d896aec5 -> 
+  custom:scripting/monoscript/fileName/AudioRecorderEditor.cs: 565168dec291afe3fa470657cfc2c123 -> 
+  custom:scripting/monoscript/fileName/AOVRecorderEditor.cs: 5ca53ccd6d7645709639507726114395 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:scripting/monoscript/fileName/RecordingSession.cs: f3ad08157c278a036224ca395f350890 -> 
+  custom:scripting/monoscript/fileName/GameViewSize.cs: f6128a6515fcafce6db32fcdfa107254 -> 
+  custom:scripting/monoscript/fileName/UnityHelpers.cs: b3e077029b574be508585124a9d839ef -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:scripting/monoscript/fileName/GIFRecorder.cs: c00ece885699fb9084deaccd3eb27518 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:scripting/monoscript/fileName/EXRRecorder.cs: 3f576ce8ddd959d51a4d7ba1999ecdbb -> 
+  custom:scripting/monoscript/fileName/RenderTextureSampler.cs: 1a7b9abab9548e1054dc40d6e2fa0270 -> 
+  custom:scripting/monoscript/fileName/GifEncoder.cs: 40f336d5c5042a8a04556b4c5804a538 -> 
+  custom:scripting/monoscript/fileName/WEBMRecorder.cs: 391b6b920cfbc02401ea522620320c93 -> 
+  custom:scripting/monoscript/fileName/GenericRecorder.cs: 90647cc400823b41df847a6cbfc29026 -> 
+  custom:scripting/monoscript/fileName/ImageInputSelector.cs: f55822da877594150873922341be92b6 -> 
+  custom:scripting/monoscript/fileName/AnimationRecorderSettingsEditor.cs: db1294bf3d48be44b6e4b2f2cc100b02 -> 
+  custom:scripting/monoscript/fileName/RecorderTrack.cs: fac9638ece7eb7daaa1302fa170613fd -> 
+  custom:scripting/monoscript/fileName/InputSettingsSelector.cs: 499a4ec92267406782b5c4f3472d53b9 -> 
+  custom:scripting/monoscript/fileName/FileNameGenerator.cs: 5c8b6eb5291c3311189e0dfadac99363 -> 
+  custom:scripting/monoscript/fileName/RecorderItem.cs: b62d2fcb9547a248575727d8a1646db8 -> 
+  custom:scripting/monoscript/fileName/TextureFlipper.cs: 825b503b2ddab9cbd8ebbf3038075092 -> 
+  custom:scripting/monoscript/fileName/AccumulationSettings.cs: fb962f0c2333934b681b167574f5e1cd -> 
+  custom:scripting/monoscript/fileName/Camera360InputPropertyDrawer.cs: af647a2fe91bec98139246321cac865d -> 
+  custom:scripting/monoscript/fileName/RecorderClipEditor.cs: 947ad5ff1f968d7fc40767d187070964 -> 
+  custom:scripting/monoscript/fileName/EXRRecorderSettingsEditor.cs: c520a04c5f01331f2c8800e289ef6d6f -> 
+  custom:scripting/monoscript/fileName/CoreEncoder.cs: dfaed86e82ad12e6a2b6740a0fb35820 -> 
+  custom:scripting/monoscript/fileName/PNGRecorderSettings.cs: 79a421225358808ff14dd88c0355d1b6 -> 
+  custom:scripting/monoscript/fileName/AspectRatioPropertyDrawer.cs: 9f18568574138839573389bde3e660a7 -> 
+  custom:scripting/monoscript/fileName/ProResEncoder.cs: b375bf2d41e3d89081c3f2d1a0823bf3 -> 
+  custom:scripting/monoscript/fileName/CameraInput.cs: bf7e0df3caf9e500f6d1c98c99e165ba -> 
+  custom:scripting/monoscript/fileName/RecorderSettings.cs: bc3ef26ac157af28e5460886c0d5ef2e -> 
+  custom:scripting/monoscript/fileName/RecorderClipTimelineEditor.cs: 2995d9f50ebc9245c6e9bd75c56415fb -> 
+  custom:scripting/monoscript/fileName/EncoderSettingsAttribute.cs: 8352396dc11cff58c65c429fdb4fc67e -> 
+  custom:scripting/monoscript/fileName/MP4Recorder.cs: af531c4e1f6d23547da08837eb16b729 -> 
+  custom:scripting/monoscript/fileName/EncoderTypeUtilities.cs: a12c4c78a6cd4fb6b93180d59ad77be8 -> 
+  custom:scripting/monoscript/fileName/PooledBufferAsyncGPUReadback.cs: 2a4e50c5dda177306c9ec935763c4378 -> 
+  custom:scripting/monoscript/fileName/AnimationRecorder.cs: f749a4250195b5467bbf05e3a976b59f -> 
+  custom:scripting/precompiled-assembly-types:Unity.Recorder.Base: 3fec19fdf10e3518c41e41a932f2042f -> 
+  custom:scripting/monoscript/fileName/AnimationRecorderSettings.cs: 5cfb1544a40f93fe0ea879bb1361c877 -> 
+  custom:scripting/monoscript/fileName/RenderTextureSamplerSettings.cs: 68adab84706346f2ecbdfd649ca9cf61 -> 
+  custom:scripting/monoscript/fileName/RecordingContext.cs: af9af1e8b283703482ba133924b5585a -> 
+  custom:scripting/monoscript/fileName/RecorderSelector.cs: c3cd2caacd181d6eff54dc260c4a1ffb -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:scripting/monoscript/fileName/RecorderInput.cs: 88fd8d8fd71b34ed7298a01f6c2d2e40 -> 
+  custom:scripting/monoscript/fileName/RenderTextureSamplerPropertyDrawer.cs: b541817d9cc9b1341d2ddfa8823b718d -> 
+  custom:scripting/monoscript/fileName/RecorderSettingsAttribute.cs: ddd228b25da7ba2ac10d13e1efacc875 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/OutputPathDrawer.cs: cffc34c1be094e6caeb13ff3b26ca679 -> 
+  custom:scripting/monoscript/fileName/EditorVersionsHelper.cs: 3ad9098caeeff0295dba8c0911f5333a -> 
+  custom:scripting/monoscript/fileName/SettingAsset.cs: 7c3790954696ae83d71055079b387931 -> 
+  custom:scripting/monoscript/fileName/OutputResolution.cs: 31c632d97e9a69bcc2ef10f6feb5bf62 -> 
+  custom:scripting/monoscript/fileName/AccumulationSettingsPropertyDrawer.cs: bfc920db0de3c29c2967e88aac1c1027 -> 
+  custom:scripting/monoscript/fileName/AnimationInputSettingsPropertyDrawer.cs: ebe1771fecebe7a93badf6354f59c990 -> 
+  custom:scripting/monoscript/fileName/CoreEncoderSettings.cs: 2b5db1db3c1fa7de4175a7e143de3ce5 -> 
+  custom:scripting/monoscript/fileName/VisualListItem.cs: 90647cc400823b41df847a6cbfc29026 -> 
+  custom:scripting/monoscript/fileName/FrameRateProperyDrawer.cs: c478c798f5354f66af45b380be0629f9 -> 
+  custom:scripting/monoscript/fileName/InputSettingsSelectorDrawer.cs: bca46dd5b59e2f574c94bef4cdb878fb -> 
+  custom:scripting/monoscript/fileName/RecorderWindow.cs: 553a30d64d5ef1dcad6b00b4eeeb3829 -> 
+  custom:scripting/monoscript/fileName/AOVCameraInputSettings.cs: 4d2fdf1142ce53d73cb43d39944ba516 -> 
+  custom:scripting/monoscript/fileName/EnumProperyDrawer.cs: 90647cc400823b41df847a6cbfc29026 -> 
+  custom:scripting/monoscript/fileName/AOVImageInputSelector.cs: b741d8d3a7cbb503c5bdf23d7e6792db -> 
+  custom:scripting/monoscript/fileName/CoreEncoderSettingsPropertyDrawer.cs: c8bdf3420d844fd4604c0d0cf3815355 -> 
+  custom:scripting/monoscript/fileName/GifEncoderSettings.cs: 812ca6afdf48b830953d76adab9d4030 -> 
+  custom:scripting/monoscript/fileName/GIFRecorderSettingsEditor.cs: 4d0f46bcf58d188895fabae5334995ae -> 
+  custom:scripting/monoscript/fileName/IEncoder.cs: 007c2ef621b0d92b5a7a6bae91d26090 -> 
+  custom:scripting/monoscript/fileName/RecorderOptions.cs: 74782d297e80d8f56c0e05a7cde4e51d -> 
+  custom:scripting/precompiled-assembly-types:Unity.Recorder.Editor: cd22b836ef1ca10e7d8c91c9be46b4bf -> 
+  custom:scripting/monoscript/fileName/ProResEncoderSettingsPropertyDrawer.cs: 68c25e6d4459336217d4b9e22eb707b4 -> 
+  custom:scripting/monoscript/fileName/ImageRecorder.cs: b804c29bfc59a61db184c1d275fe4101 -> 
+  custom:scripting/monoscript/fileName/EditableLabel.cs: 4f8fa2c6092744ed6607a411e3f617c0 -> 
+  custom:scripting/monoscript/fileName/GameViewInput.cs: 596e7ffa2d11b2002176644af3247ea6 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/SerializedDictionnary.cs: 90647cc400823b41df847a6cbfc29026 -> 
+  custom:scripting/monoscript/fileName/HammersleySequence.cs: b06601f044912976f668045b7d4c79a8 -> 
+  custom:scripting/monoscript/fileName/_RecorderComponent.cs: 8c268d1df4e18643d83ea9c6eeba2d9f -> 
+  custom:scripting/monoscript/fileName/IAccumulation.cs: 38dee62d444423165276e3254554d005 -> 
+  custom:scripting/monoscript/fileName/RecorderController.cs: 5760bd2995080b8d0d9d9e88ab8933c6 -> 
+  custom:scripting/monoscript/fileName/EXRRecorderSettings.cs: bf113df492cb5b25e11ec144a73c2f74 -> 
+========================================================================
+Received Import Request.
+  Time since last request: 37913.379398 seconds.
+  path: Assets/Scripts/PlayerGroundSensor.cs
+  artifactKey: Guid(d871f311d9c6da94e8d920e027dc9d81) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scripts/PlayerGroundSensor.cs using Guid(d871f311d9c6da94e8d920e027dc9d81) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '34ae3b833f9b08cc1c9b954626d66220') in 0.002484 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Prepare
+Caller must complete domain reload
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.375 seconds
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.877 seconds
+Domain Reload Profiling: 1252ms
+	BeginReloadAssembly (133ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (10ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (30ms)
+	RebuildCommonClasses (26ms)
+	RebuildNativeTypeToScriptingClass (9ms)
+	initialDomainReloadingComplete (22ms)
+	LoadAllAssembliesAndSetupDomain (185ms)
+		LoadAssemblies (231ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (22ms)
+			TypeCache.Refresh (7ms)
+				TypeCache.ScanAssembly (0ms)
+			ScanForSourceGeneratedMonoScriptInfo (9ms)
+			ResolveRequiredComponents (5ms)
+	FinalizeReload (877ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (339ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (5ms)
+			SetLoadedEditorAssemblies (4ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (57ms)
+			ProcessInitializeOnLoadAttributes (243ms)
+			ProcessInitializeOnLoadMethodAttributes (28ms)
+			AfterProcessingInitializeOnLoad (2ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (11ms)
+Refreshing native plugins compatible for Editor in 3.83 ms, found 7 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 4139 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 34 unused Assets / (0.5 MB). Loaded Objects now: 4629.
+Memory consumption went from 149.1 MB to 148.6 MB.
+Total: 3.222200 ms (FindLiveObjects: 0.289700 ms CreateObjectMapping: 0.127300 ms MarkObjects: 2.475900 ms  DeleteObjects: 0.328400 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:scripting/monoscript/fileName/WEBMRecorderSettingsEditor.cs: 5559c87f45d3b65fac8d5ac4ef5e81c8 -> 
+  custom:scripting/monoscript/fileName/UIElementHelper.cs: 9f9438adfe3361012ea6280d4cdb2df4 -> 
+  custom:scripting/monoscript/fileName/AOVCameraInput.cs: c23c8ce885672bc57e25263b3efd067a -> 
+  custom:scripting/monoscript/fileName/BaseTextureRecorder.cs: 90647cc400823b41df847a6cbfc29026 -> 
+  custom:scripting/monoscript/fileName/Recorder.cs: a7e319d512627774f8215ba0b76f0bcb -> 
+  custom:scripting/monoscript/fileName/AudioRecorder.cs: 89550121570f22445b4a1b28daea3cf9 -> 
+  custom:scripting/monoscript/fileName/PanelSplitter.cs: 5ff6c6e385b6b12ca322a9c92ac6f371 -> 
+  custom:scripting/monoscript/fileName/ImageRecorderSettings.cs: a7ab05fac9382c03607c40fe73956ed6 -> 
+  custom:scripting/monoscript/fileName/RecorderClip.cs: 897017f45cb3c30f306724d1fa17a8fe -> 
+  custom:scripting/monoscript/fileName/GIFRecorderSettings.cs: 979f88ae1e7731daed242ab2fdebbc0e -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:scripting/monoscript/fileName/MovieRecorder.cs: 024785cf83e1399f425b2aa115d22e2b -> 
+  custom:scripting/monoscript/fileName/RecorderControllerSettingsPresetEditor.cs: 49aed206ae65ed5ac6b420f7104cd52d -> 
+  custom:scripting/monoscript/fileName/AudioInput.cs: 499e96d8f0b35d362bd956c0975bb873 -> 
+  custom:scripting/monoscript/fileName/WEBMRecorderSettings.cs: c176c43abbe456aeea55c2aef862801b -> 
+  custom:scripting/monoscript/fileName/RecorderControllerSettingsPreset.cs: 78b391c1384ac60213ef58d50e78d553 -> 
+  custom:scripting/monoscript/fileName/GameViewInputSettings.cs: a7ae22123f532f5bbcb39c654c998b57 -> 
+  custom:scripting/monoscript/fileName/GameViewInputPropertyDrawer.cs: ae2c8a99c5e33d3d1ffc8232415130e8 -> 
+  custom:scripting/monoscript/fileName/Camera360Input.cs: dc473b118c57e0734b0cd3476e333c06 -> 
+  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
+  custom:scripting/monoscript/fileName/RecorderPreferencesSettingsProvider.cs: d92d314b87f7c2170e267636ebf38224 -> 
+  custom:scripting/monoscript/fileName/RecorderBindings.cs: ac25db5b587307cfea909607f62e5641 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:scripting/monoscript/fileName/GIFWrapper.cs: 6ef8898a12699129e8f81f06a649cad1 -> 
+  custom:scripting/monoscript/fileName/SceneHook.cs: 80fa8928b499d44515dd60e0bc895128 -> 
+  custom:scripting/monoscript/fileName/AnimationInput.cs: e810137278708a698c5ccddaeb1a1e64 -> 
+  custom:scripting/monoscript/fileName/OutputResolutionPropertyDrawer.cs: 0e33ffdf424417a2e685685cfc04d4b1 -> 
+  custom:scripting/monoscript/fileName/EnumHelper.cs: 117b5609cc2a1ae41785cd0c8767815f -> 
+  custom:scripting/monoscript/fileName/OutputPath.cs: ee51fcffcd8929d224a5e3fb152d5f62 -> 
+  custom:scripting/monoscript/fileName/FileNameGeneratorDrawer.cs: a3ea71dec141084df9b7ffa19c11e2cb -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:scripting/monoscript/fileName/RecorderPreferencesWindowGUIScope.cs: 7a2eba6fcb6829ea8b200991a02c9c06 -> 
+  custom:scripting/monoscript/fileName/AspectRatio.cs: 18e3efa554f8258b676d4de53e38b642 -> 
+  custom:scripting/monoscript/fileName/CameraInputSettings.cs: 6738f6dd994f658d2cbf6f5f3ba05a0e -> 
+  custom:scripting/monoscript/fileName/RefHandle.cs: 90647cc400823b41df847a6cbfc29026 -> 
+  custom:scripting/monoscript/fileName/CameraCapture.cs: c6dcba1380d9a4fa09f4e36182a45a73 -> 
+  custom:scripting/monoscript/fileName/RecorderControllerSettings.cs: 989e0caa64af9b76551d4ff6bd15f598 -> 
+  custom:scripting/monoscript/fileName/TargetedPropertyDrawer.cs: 90647cc400823b41df847a6cbfc29026 -> 
+  custom:scripting/monoscript/fileName/MovieRecorderSettings.cs: 02a667a67b113b1f65e3fcadcc882513 -> 
+  custom:scripting/monoscript/fileName/RenderTextureInputSettings.cs: ebca820667a63031a7597db85d26451a -> 
+  custom:scripting/monoscript/fileName/ImageRecorderEditor.cs: d3134ae4c1dfd8e056bace11130b7692 -> 
+  custom:scripting/monoscript/fileName/ProResEncoderSettings.cs: 4aca03881946a7fe9acacf199434009e -> 
+  custom:scripting/monoscript/fileName/_FrameRequestComponent.cs: b34f171daaafc65da55ea68e2ed89f2b -> 
+  custom:scripting/monoscript/fileName/RenderTextureInput.cs: 5dea77837ae3c82bb14643cd82dc06dc -> 
+  custom:scripting/monoscript/fileName/RecorderAnalytics.cs: 0fa40093f6ac3fe75e92d746d563e5ee -> 
+  custom:scripting/monoscript/fileName/MP4RecorderSettingsEditor.cs: 68a64b16a7961d71fa7286fd1f782e9b -> 
+  custom:scripting/monoscript/fileName/RecorderBindingsEditor.cs: f7451a0e1cea6404b2976d2b2c42e273 -> 
+  custom:scripting/monoscript/fileName/BaseRenderTextureInput.cs: 5dc13661a5a0dca5d09ca211933a44e2 -> 
+  custom:scripting/monoscript/fileName/StatusBarHelper.cs: da04a6ed046f8a62f416d5d3ea415bef -> 
+  custom:scripting/precompiled-assembly-types:Unity.Recorder: bd5378c99f6216e06dd6e2c2a60a86a4 -> 
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:scripting/monoscript/fileName/Camera360InputSettings.cs: 3d5eaf1cb3a9df6f9d1d52f3c3018c46 -> 
+  custom:scripting/monoscript/fileName/PNGRecorderSettingsEditor.cs: 4970e6657bb34f7efc2c7d8168c7358b -> 
+  custom:scripting/monoscript/fileName/ImageHeightSelector.cs: d1a7972bf1d79d90f09ab23c718afe39 -> 
+  custom:scripting/monoscript/fileName/AnimationInputSettings.cs: d64a99ebbd13660e9264cb4111ab9832 -> 
+  custom:scripting/monoscript/fileName/MP4RecorderSettings.cs: 551f5535c05b86d6ee91684eced14987 -> 
+  custom:scripting/monoscript/fileName/RecorderPreferencesSettings.cs: 761b0a55fc5e50239a1d0c4bfc968274 -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:scripting/monoscript/fileName/RecorderSettingsPrefsEditor.cs: ba9e697f1d269c2c960a41bc543fa408 -> 
+  custom:scripting/monoscript/fileName/ProResWrapper.cs: 712515ef615766c98115c6a20d85d6c8 -> 
+  custom:scripting/monoscript/fileName/RecordModePropertyDrawer.cs: 165332db07362bbcab2d8dc6d1e1dfda -> 
+  custom:scripting/monoscript/fileName/ImageInputSettings.cs: 98a2aedd167d40f01804b04845eeaf15 -> 
+  custom:scripting/monoscript/fileName/SerializableObjHelper.cs: f19f181f3f05e8e393225dd7030fb66a -> 
+  custom:scripting/monoscript/fileName/InputPropertyDrawer.cs: 90647cc400823b41df847a6cbfc29026 -> 
+  custom:scripting/monoscript/fileName/AudioInputSettings.cs: a2c930fca1dd5e27705fbacf39727bb4 -> 
+  custom:scripting/monoscript/fileName/InputSettings.cs: 35c56ce5488c6b464726305dcbd33b3d -> 
+  custom:scripting/monoscript/fileName/RecorderEditor.cs: 736e59ba52eea987abc47f36a836e575 -> 
+  custom:scripting/monoscript/fileName/AudioRecorderSettings.cs: 0b00f2c93558486cc61a06f270f43fea -> 
+  custom:scripting/monoscript/fileName/RecordersInventory.cs: fb714c8df18f9b7fc7f3361f604ae3dc -> 
+  custom:scripting/monoscript/fileName/BaseFCRecorderSettings.cs: fab928553cedb8703ac192d6cf7b6294 -> 
+  custom:scripting/monoscript/fileName/AOVRecorderSettings.cs: cdc731153cd2f1f739300a28ea6a6608 -> 
+  custom:scripting/monoscript/fileName/EXRCompressionTypeDrawer.cs: 301cb614ecf84a4dab346c5f76ea2016 -> 
+  custom:scripting/monoscript/fileName/AOVRecorder.cs: c53e83f1863b3ea80b6df3885cdb8c82 -> 
+  custom:scripting/monoscript/fileName/IEncoderSettings.cs: c7d04fadacf538db841606cc656ae724 -> 
+  custom:scripting/monoscript/fileName/ShutterProfileTypePropertyDrawer.cs: 18a32c647eca27716eabcb5a44f00e32 -> 
+  custom:scripting/monoscript/fileName/MovieRecorderEditor.cs: eb00ddb8a76b8dfb7c88b7826a49d38b -> 
+  custom:scripting/monoscript/fileName/RenderTextureInputSettingsPropertyDrawer.cs: 809602b52454cd1e6229756218a8f453 -> 
+  custom:scripting/monoscript/fileName/RecorderPlayableBehaviour.cs: 80165a21f4cd0dda690f708a19d389bd -> 
+  custom:scripting/monoscript/fileName/GifEncoderSettingsPropertyDrawer.cs: b36c9a7eaaefccda514b23d7e14761ca -> 
+  custom:scripting/monoscript/fileName/PNGRecorder.cs: 08fd40f88cb6b18c96882f263639f57d -> 
+  custom:scripting/monoscript/fileName/CameraInputSettingsPropertyDrawer.cs: 91928abf1abf88be098cb088d896aec5 -> 
+  custom:scripting/monoscript/fileName/AudioRecorderEditor.cs: 565168dec291afe3fa470657cfc2c123 -> 
+  custom:scripting/monoscript/fileName/AOVRecorderEditor.cs: 5ca53ccd6d7645709639507726114395 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:scripting/monoscript/fileName/RecordingSession.cs: f3ad08157c278a036224ca395f350890 -> 
+  custom:scripting/monoscript/fileName/GameViewSize.cs: f6128a6515fcafce6db32fcdfa107254 -> 
+  custom:scripting/monoscript/fileName/UnityHelpers.cs: b3e077029b574be508585124a9d839ef -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:scripting/monoscript/fileName/GIFRecorder.cs: c00ece885699fb9084deaccd3eb27518 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:scripting/monoscript/fileName/EXRRecorder.cs: 3f576ce8ddd959d51a4d7ba1999ecdbb -> 
+  custom:scripting/monoscript/fileName/RenderTextureSampler.cs: 1a7b9abab9548e1054dc40d6e2fa0270 -> 
+  custom:scripting/monoscript/fileName/GifEncoder.cs: 40f336d5c5042a8a04556b4c5804a538 -> 
+  custom:scripting/monoscript/fileName/WEBMRecorder.cs: 391b6b920cfbc02401ea522620320c93 -> 
+  custom:scripting/monoscript/fileName/GenericRecorder.cs: 90647cc400823b41df847a6cbfc29026 -> 
+  custom:scripting/monoscript/fileName/ImageInputSelector.cs: f55822da877594150873922341be92b6 -> 
+  custom:scripting/monoscript/fileName/AnimationRecorderSettingsEditor.cs: db1294bf3d48be44b6e4b2f2cc100b02 -> 
+  custom:scripting/monoscript/fileName/RecorderTrack.cs: fac9638ece7eb7daaa1302fa170613fd -> 
+  custom:scripting/monoscript/fileName/InputSettingsSelector.cs: 499a4ec92267406782b5c4f3472d53b9 -> 
+  custom:scripting/monoscript/fileName/FileNameGenerator.cs: 5c8b6eb5291c3311189e0dfadac99363 -> 
+  custom:scripting/monoscript/fileName/RecorderItem.cs: b62d2fcb9547a248575727d8a1646db8 -> 
+  custom:scripting/monoscript/fileName/TextureFlipper.cs: 825b503b2ddab9cbd8ebbf3038075092 -> 
+  custom:scripting/monoscript/fileName/AccumulationSettings.cs: fb962f0c2333934b681b167574f5e1cd -> 
+  custom:scripting/monoscript/fileName/Camera360InputPropertyDrawer.cs: af647a2fe91bec98139246321cac865d -> 
+  custom:scripting/monoscript/fileName/RecorderClipEditor.cs: 947ad5ff1f968d7fc40767d187070964 -> 
+  custom:scripting/monoscript/fileName/EXRRecorderSettingsEditor.cs: c520a04c5f01331f2c8800e289ef6d6f -> 
+  custom:scripting/monoscript/fileName/CoreEncoder.cs: dfaed86e82ad12e6a2b6740a0fb35820 -> 
+  custom:scripting/monoscript/fileName/PNGRecorderSettings.cs: 79a421225358808ff14dd88c0355d1b6 -> 
+  custom:scripting/monoscript/fileName/AspectRatioPropertyDrawer.cs: 9f18568574138839573389bde3e660a7 -> 
+  custom:scripting/monoscript/fileName/ProResEncoder.cs: b375bf2d41e3d89081c3f2d1a0823bf3 -> 
+  custom:scripting/monoscript/fileName/CameraInput.cs: bf7e0df3caf9e500f6d1c98c99e165ba -> 
+  custom:scripting/monoscript/fileName/RecorderSettings.cs: bc3ef26ac157af28e5460886c0d5ef2e -> 
+  custom:scripting/monoscript/fileName/RecorderClipTimelineEditor.cs: 2995d9f50ebc9245c6e9bd75c56415fb -> 
+  custom:scripting/monoscript/fileName/EncoderSettingsAttribute.cs: 8352396dc11cff58c65c429fdb4fc67e -> 
+  custom:scripting/monoscript/fileName/MP4Recorder.cs: af531c4e1f6d23547da08837eb16b729 -> 
+  custom:scripting/monoscript/fileName/EncoderTypeUtilities.cs: a12c4c78a6cd4fb6b93180d59ad77be8 -> 
+  custom:scripting/monoscript/fileName/PooledBufferAsyncGPUReadback.cs: 2a4e50c5dda177306c9ec935763c4378 -> 
+  custom:scripting/monoscript/fileName/AnimationRecorder.cs: f749a4250195b5467bbf05e3a976b59f -> 
+  custom:scripting/precompiled-assembly-types:Unity.Recorder.Base: 3fec19fdf10e3518c41e41a932f2042f -> 
+  custom:scripting/monoscript/fileName/AnimationRecorderSettings.cs: 5cfb1544a40f93fe0ea879bb1361c877 -> 
+  custom:scripting/monoscript/fileName/RenderTextureSamplerSettings.cs: 68adab84706346f2ecbdfd649ca9cf61 -> 
+  custom:scripting/monoscript/fileName/RecordingContext.cs: af9af1e8b283703482ba133924b5585a -> 
+  custom:scripting/monoscript/fileName/RecorderSelector.cs: c3cd2caacd181d6eff54dc260c4a1ffb -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:scripting/monoscript/fileName/RecorderInput.cs: 88fd8d8fd71b34ed7298a01f6c2d2e40 -> 
+  custom:scripting/monoscript/fileName/RenderTextureSamplerPropertyDrawer.cs: b541817d9cc9b1341d2ddfa8823b718d -> 
+  custom:scripting/monoscript/fileName/RecorderSettingsAttribute.cs: ddd228b25da7ba2ac10d13e1efacc875 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/OutputPathDrawer.cs: cffc34c1be094e6caeb13ff3b26ca679 -> 
+  custom:scripting/monoscript/fileName/EditorVersionsHelper.cs: 3ad9098caeeff0295dba8c0911f5333a -> 
+  custom:scripting/monoscript/fileName/SettingAsset.cs: 7c3790954696ae83d71055079b387931 -> 
+  custom:scripting/monoscript/fileName/OutputResolution.cs: 31c632d97e9a69bcc2ef10f6feb5bf62 -> 
+  custom:scripting/monoscript/fileName/AccumulationSettingsPropertyDrawer.cs: bfc920db0de3c29c2967e88aac1c1027 -> 
+  custom:scripting/monoscript/fileName/AnimationInputSettingsPropertyDrawer.cs: ebe1771fecebe7a93badf6354f59c990 -> 
+  custom:scripting/monoscript/fileName/CoreEncoderSettings.cs: 2b5db1db3c1fa7de4175a7e143de3ce5 -> 
+  custom:scripting/monoscript/fileName/VisualListItem.cs: 90647cc400823b41df847a6cbfc29026 -> 
+  custom:scripting/monoscript/fileName/FrameRateProperyDrawer.cs: c478c798f5354f66af45b380be0629f9 -> 
+  custom:scripting/monoscript/fileName/InputSettingsSelectorDrawer.cs: bca46dd5b59e2f574c94bef4cdb878fb -> 
+  custom:scripting/monoscript/fileName/RecorderWindow.cs: 553a30d64d5ef1dcad6b00b4eeeb3829 -> 
+  custom:scripting/monoscript/fileName/AOVCameraInputSettings.cs: 4d2fdf1142ce53d73cb43d39944ba516 -> 
+  custom:scripting/monoscript/fileName/EnumProperyDrawer.cs: 90647cc400823b41df847a6cbfc29026 -> 
+  custom:scripting/monoscript/fileName/AOVImageInputSelector.cs: b741d8d3a7cbb503c5bdf23d7e6792db -> 
+  custom:scripting/monoscript/fileName/CoreEncoderSettingsPropertyDrawer.cs: c8bdf3420d844fd4604c0d0cf3815355 -> 
+  custom:scripting/monoscript/fileName/GifEncoderSettings.cs: 812ca6afdf48b830953d76adab9d4030 -> 
+  custom:scripting/monoscript/fileName/GIFRecorderSettingsEditor.cs: 4d0f46bcf58d188895fabae5334995ae -> 
+  custom:scripting/monoscript/fileName/IEncoder.cs: 007c2ef621b0d92b5a7a6bae91d26090 -> 
+  custom:scripting/monoscript/fileName/RecorderOptions.cs: 74782d297e80d8f56c0e05a7cde4e51d -> 
+  custom:scripting/precompiled-assembly-types:Unity.Recorder.Editor: cd22b836ef1ca10e7d8c91c9be46b4bf -> 
+  custom:scripting/monoscript/fileName/ProResEncoderSettingsPropertyDrawer.cs: 68c25e6d4459336217d4b9e22eb707b4 -> 
+  custom:scripting/monoscript/fileName/ImageRecorder.cs: b804c29bfc59a61db184c1d275fe4101 -> 
+  custom:scripting/monoscript/fileName/EditableLabel.cs: 4f8fa2c6092744ed6607a411e3f617c0 -> 
+  custom:scripting/monoscript/fileName/GameViewInput.cs: 596e7ffa2d11b2002176644af3247ea6 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/SerializedDictionnary.cs: 90647cc400823b41df847a6cbfc29026 -> 
+  custom:scripting/monoscript/fileName/HammersleySequence.cs: b06601f044912976f668045b7d4c79a8 -> 
+  custom:scripting/monoscript/fileName/_RecorderComponent.cs: 8c268d1df4e18643d83ea9c6eeba2d9f -> 
+  custom:scripting/precompiled-assembly-types:Assembly-CSharp: b85a2cdb8c77fb0e002301f392fae5e8 -> defebb914bce85679585d705a2702bc4
+  custom:scripting/monoscript/fileName/IAccumulation.cs: 38dee62d444423165276e3254554d005 -> 
+  custom:scripting/monoscript/fileName/RecorderController.cs: 5760bd2995080b8d0d9d9e88ab8933c6 -> 
+  custom:scripting/monoscript/fileName/EXRRecorderSettings.cs: bf113df492cb5b25e11ec144a73c2f74 -> 
+========================================================================
+Received Import Request.
+  Time since last request: 37.635515 seconds.
+  path: Assets/Scripts/EnemyBarrierSensor.cs
+  artifactKey: Guid(f0be37d0b307e2b46b43d81de1a643c1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scripts/EnemyBarrierSensor.cs using Guid(f0be37d0b307e2b46b43d81de1a643c1) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'e19220b9dfeee207a8f92a3a717d94e1') in 0.001882 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Prepare
+Caller must complete domain reload
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.372 seconds
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.897 seconds
+Domain Reload Profiling: 1269ms
+	BeginReloadAssembly (135ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (10ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (32ms)
+	RebuildCommonClasses (26ms)
+	RebuildNativeTypeToScriptingClass (9ms)
+	initialDomainReloadingComplete (22ms)
+	LoadAllAssembliesAndSetupDomain (179ms)
+		LoadAssemblies (225ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (22ms)
+			TypeCache.Refresh (7ms)
+				TypeCache.ScanAssembly (0ms)
+			ScanForSourceGeneratedMonoScriptInfo (8ms)
+			ResolveRequiredComponents (5ms)
+	FinalizeReload (897ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (354ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (5ms)
+			SetLoadedEditorAssemblies (4ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (62ms)
+			ProcessInitializeOnLoadAttributes (253ms)
+			ProcessInitializeOnLoadMethodAttributes (28ms)
+			AfterProcessingInitializeOnLoad (2ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (11ms)
+Refreshing native plugins compatible for Editor in 3.62 ms, found 7 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 4138 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 34 unused Assets / (0.5 MB). Loaded Objects now: 4632.
+Memory consumption went from 149.1 MB to 148.6 MB.
+Total: 3.459600 ms (FindLiveObjects: 0.289000 ms CreateObjectMapping: 0.246200 ms MarkObjects: 2.630200 ms  DeleteObjects: 0.293200 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:scripting/monoscript/fileName/WEBMRecorderSettingsEditor.cs: 5559c87f45d3b65fac8d5ac4ef5e81c8 -> 
+  custom:scripting/monoscript/fileName/UIElementHelper.cs: 9f9438adfe3361012ea6280d4cdb2df4 -> 
+  custom:scripting/monoscript/fileName/AOVCameraInput.cs: c23c8ce885672bc57e25263b3efd067a -> 
+  custom:scripting/monoscript/fileName/BaseTextureRecorder.cs: 90647cc400823b41df847a6cbfc29026 -> 
+  custom:scripting/monoscript/fileName/Recorder.cs: a7e319d512627774f8215ba0b76f0bcb -> 
+  custom:scripting/monoscript/fileName/AudioRecorder.cs: 89550121570f22445b4a1b28daea3cf9 -> 
+  custom:scripting/monoscript/fileName/PanelSplitter.cs: 5ff6c6e385b6b12ca322a9c92ac6f371 -> 
+  custom:scripting/monoscript/fileName/ImageRecorderSettings.cs: a7ab05fac9382c03607c40fe73956ed6 -> 
+  custom:scripting/monoscript/fileName/RecorderClip.cs: 897017f45cb3c30f306724d1fa17a8fe -> 
+  custom:scripting/monoscript/fileName/GIFRecorderSettings.cs: 979f88ae1e7731daed242ab2fdebbc0e -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:scripting/monoscript/fileName/MovieRecorder.cs: 024785cf83e1399f425b2aa115d22e2b -> 
+  custom:scripting/monoscript/fileName/RecorderControllerSettingsPresetEditor.cs: 49aed206ae65ed5ac6b420f7104cd52d -> 
+  custom:scripting/monoscript/fileName/AudioInput.cs: 499e96d8f0b35d362bd956c0975bb873 -> 
+  custom:scripting/monoscript/fileName/WEBMRecorderSettings.cs: c176c43abbe456aeea55c2aef862801b -> 
+  custom:scripting/monoscript/fileName/RecorderControllerSettingsPreset.cs: 78b391c1384ac60213ef58d50e78d553 -> 
+  custom:scripting/monoscript/fileName/GameViewInputSettings.cs: a7ae22123f532f5bbcb39c654c998b57 -> 
+  custom:scripting/monoscript/fileName/GameViewInputPropertyDrawer.cs: ae2c8a99c5e33d3d1ffc8232415130e8 -> 
+  custom:scripting/monoscript/fileName/Camera360Input.cs: dc473b118c57e0734b0cd3476e333c06 -> 
+  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
+  custom:scripting/monoscript/fileName/RecorderPreferencesSettingsProvider.cs: d92d314b87f7c2170e267636ebf38224 -> 
+  custom:scripting/monoscript/fileName/RecorderBindings.cs: ac25db5b587307cfea909607f62e5641 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:scripting/monoscript/fileName/GIFWrapper.cs: 6ef8898a12699129e8f81f06a649cad1 -> 
+  custom:scripting/monoscript/fileName/SceneHook.cs: 80fa8928b499d44515dd60e0bc895128 -> 
+  custom:scripting/monoscript/fileName/AnimationInput.cs: e810137278708a698c5ccddaeb1a1e64 -> 
+  custom:scripting/monoscript/fileName/OutputResolutionPropertyDrawer.cs: 0e33ffdf424417a2e685685cfc04d4b1 -> 
+  custom:scripting/monoscript/fileName/EnumHelper.cs: 117b5609cc2a1ae41785cd0c8767815f -> 
+  custom:scripting/monoscript/fileName/OutputPath.cs: ee51fcffcd8929d224a5e3fb152d5f62 -> 
+  custom:scripting/monoscript/fileName/FileNameGeneratorDrawer.cs: a3ea71dec141084df9b7ffa19c11e2cb -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:scripting/monoscript/fileName/RecorderPreferencesWindowGUIScope.cs: 7a2eba6fcb6829ea8b200991a02c9c06 -> 
+  custom:scripting/monoscript/fileName/AspectRatio.cs: 18e3efa554f8258b676d4de53e38b642 -> 
+  custom:scripting/monoscript/fileName/CameraInputSettings.cs: 6738f6dd994f658d2cbf6f5f3ba05a0e -> 
+  custom:scripting/monoscript/fileName/RefHandle.cs: 90647cc400823b41df847a6cbfc29026 -> 
+  custom:scripting/monoscript/fileName/CameraCapture.cs: c6dcba1380d9a4fa09f4e36182a45a73 -> 
+  custom:scripting/monoscript/fileName/RecorderControllerSettings.cs: 989e0caa64af9b76551d4ff6bd15f598 -> 
+  custom:scripting/monoscript/fileName/TargetedPropertyDrawer.cs: 90647cc400823b41df847a6cbfc29026 -> 
+  custom:scripting/monoscript/fileName/MovieRecorderSettings.cs: 02a667a67b113b1f65e3fcadcc882513 -> 
+  custom:scripting/monoscript/fileName/RenderTextureInputSettings.cs: ebca820667a63031a7597db85d26451a -> 
+  custom:scripting/monoscript/fileName/ImageRecorderEditor.cs: d3134ae4c1dfd8e056bace11130b7692 -> 
+  custom:scripting/monoscript/fileName/ProResEncoderSettings.cs: 4aca03881946a7fe9acacf199434009e -> 
+  custom:scripting/monoscript/fileName/_FrameRequestComponent.cs: b34f171daaafc65da55ea68e2ed89f2b -> 
+  custom:scripting/monoscript/fileName/RenderTextureInput.cs: 5dea77837ae3c82bb14643cd82dc06dc -> 
+  custom:scripting/monoscript/fileName/RecorderAnalytics.cs: 0fa40093f6ac3fe75e92d746d563e5ee -> 
+  custom:scripting/monoscript/fileName/MP4RecorderSettingsEditor.cs: 68a64b16a7961d71fa7286fd1f782e9b -> 
+  custom:scripting/monoscript/fileName/RecorderBindingsEditor.cs: f7451a0e1cea6404b2976d2b2c42e273 -> 
+  custom:scripting/monoscript/fileName/BaseRenderTextureInput.cs: 5dc13661a5a0dca5d09ca211933a44e2 -> 
+  custom:scripting/monoscript/fileName/StatusBarHelper.cs: da04a6ed046f8a62f416d5d3ea415bef -> 
+  custom:scripting/precompiled-assembly-types:Unity.Recorder: bd5378c99f6216e06dd6e2c2a60a86a4 -> 
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:scripting/monoscript/fileName/Camera360InputSettings.cs: 3d5eaf1cb3a9df6f9d1d52f3c3018c46 -> 
+  custom:scripting/monoscript/fileName/PNGRecorderSettingsEditor.cs: 4970e6657bb34f7efc2c7d8168c7358b -> 
+  custom:scripting/monoscript/fileName/ImageHeightSelector.cs: d1a7972bf1d79d90f09ab23c718afe39 -> 
+  custom:scripting/monoscript/fileName/AnimationInputSettings.cs: d64a99ebbd13660e9264cb4111ab9832 -> 
+  custom:scripting/monoscript/fileName/MP4RecorderSettings.cs: 551f5535c05b86d6ee91684eced14987 -> 
+  custom:scripting/monoscript/fileName/RecorderPreferencesSettings.cs: 761b0a55fc5e50239a1d0c4bfc968274 -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:scripting/monoscript/fileName/RecorderSettingsPrefsEditor.cs: ba9e697f1d269c2c960a41bc543fa408 -> 
+  custom:scripting/monoscript/fileName/ProResWrapper.cs: 712515ef615766c98115c6a20d85d6c8 -> 
+  custom:scripting/monoscript/fileName/RecordModePropertyDrawer.cs: 165332db07362bbcab2d8dc6d1e1dfda -> 
+  custom:scripting/monoscript/fileName/ImageInputSettings.cs: 98a2aedd167d40f01804b04845eeaf15 -> 
+  custom:scripting/monoscript/fileName/SerializableObjHelper.cs: f19f181f3f05e8e393225dd7030fb66a -> 
+  custom:scripting/monoscript/fileName/InputPropertyDrawer.cs: 90647cc400823b41df847a6cbfc29026 -> 
+  custom:scripting/monoscript/fileName/AudioInputSettings.cs: a2c930fca1dd5e27705fbacf39727bb4 -> 
+  custom:scripting/monoscript/fileName/InputSettings.cs: 35c56ce5488c6b464726305dcbd33b3d -> 
+  custom:scripting/monoscript/fileName/RecorderEditor.cs: 736e59ba52eea987abc47f36a836e575 -> 
+  custom:scripting/monoscript/fileName/AudioRecorderSettings.cs: 0b00f2c93558486cc61a06f270f43fea -> 
+  custom:scripting/monoscript/fileName/RecordersInventory.cs: fb714c8df18f9b7fc7f3361f604ae3dc -> 
+  custom:scripting/monoscript/fileName/BaseFCRecorderSettings.cs: fab928553cedb8703ac192d6cf7b6294 -> 
+  custom:scripting/monoscript/fileName/AOVRecorderSettings.cs: cdc731153cd2f1f739300a28ea6a6608 -> 
+  custom:scripting/monoscript/fileName/EXRCompressionTypeDrawer.cs: 301cb614ecf84a4dab346c5f76ea2016 -> 
+  custom:scripting/monoscript/fileName/AOVRecorder.cs: c53e83f1863b3ea80b6df3885cdb8c82 -> 
+  custom:scripting/monoscript/fileName/IEncoderSettings.cs: c7d04fadacf538db841606cc656ae724 -> 
+  custom:scripting/monoscript/fileName/ShutterProfileTypePropertyDrawer.cs: 18a32c647eca27716eabcb5a44f00e32 -> 
+  custom:scripting/monoscript/fileName/MovieRecorderEditor.cs: eb00ddb8a76b8dfb7c88b7826a49d38b -> 
+  custom:scripting/monoscript/fileName/RenderTextureInputSettingsPropertyDrawer.cs: 809602b52454cd1e6229756218a8f453 -> 
+  custom:scripting/monoscript/fileName/RecorderPlayableBehaviour.cs: 80165a21f4cd0dda690f708a19d389bd -> 
+  custom:scripting/monoscript/fileName/GifEncoderSettingsPropertyDrawer.cs: b36c9a7eaaefccda514b23d7e14761ca -> 
+  custom:scripting/monoscript/fileName/PNGRecorder.cs: 08fd40f88cb6b18c96882f263639f57d -> 
+  custom:scripting/monoscript/fileName/CameraInputSettingsPropertyDrawer.cs: 91928abf1abf88be098cb088d896aec5 -> 
+  custom:scripting/monoscript/fileName/AudioRecorderEditor.cs: 565168dec291afe3fa470657cfc2c123 -> 
+  custom:scripting/monoscript/fileName/AOVRecorderEditor.cs: 5ca53ccd6d7645709639507726114395 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:scripting/monoscript/fileName/RecordingSession.cs: f3ad08157c278a036224ca395f350890 -> 
+  custom:scripting/monoscript/fileName/GameViewSize.cs: f6128a6515fcafce6db32fcdfa107254 -> 
+  custom:scripting/monoscript/fileName/UnityHelpers.cs: b3e077029b574be508585124a9d839ef -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:scripting/monoscript/fileName/GIFRecorder.cs: c00ece885699fb9084deaccd3eb27518 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:scripting/monoscript/fileName/EXRRecorder.cs: 3f576ce8ddd959d51a4d7ba1999ecdbb -> 
+  custom:scripting/monoscript/fileName/RenderTextureSampler.cs: 1a7b9abab9548e1054dc40d6e2fa0270 -> 
+  custom:scripting/monoscript/fileName/GifEncoder.cs: 40f336d5c5042a8a04556b4c5804a538 -> 
+  custom:scripting/monoscript/fileName/WEBMRecorder.cs: 391b6b920cfbc02401ea522620320c93 -> 
+  custom:scripting/monoscript/fileName/GenericRecorder.cs: 90647cc400823b41df847a6cbfc29026 -> 
+  custom:scripting/monoscript/fileName/ImageInputSelector.cs: f55822da877594150873922341be92b6 -> 
+  custom:scripting/monoscript/fileName/AnimationRecorderSettingsEditor.cs: db1294bf3d48be44b6e4b2f2cc100b02 -> 
+  custom:scripting/monoscript/fileName/RecorderTrack.cs: fac9638ece7eb7daaa1302fa170613fd -> 
+  custom:scripting/monoscript/fileName/InputSettingsSelector.cs: 499a4ec92267406782b5c4f3472d53b9 -> 
+  custom:scripting/monoscript/fileName/FileNameGenerator.cs: 5c8b6eb5291c3311189e0dfadac99363 -> 
+  custom:scripting/monoscript/fileName/RecorderItem.cs: b62d2fcb9547a248575727d8a1646db8 -> 
+  custom:scripting/monoscript/fileName/TextureFlipper.cs: 825b503b2ddab9cbd8ebbf3038075092 -> 
+  custom:scripting/monoscript/fileName/AccumulationSettings.cs: fb962f0c2333934b681b167574f5e1cd -> 
+  custom:scripting/monoscript/fileName/Camera360InputPropertyDrawer.cs: af647a2fe91bec98139246321cac865d -> 
+  custom:scripting/monoscript/fileName/RecorderClipEditor.cs: 947ad5ff1f968d7fc40767d187070964 -> 
+  custom:scripting/monoscript/fileName/EXRRecorderSettingsEditor.cs: c520a04c5f01331f2c8800e289ef6d6f -> 
+  custom:scripting/monoscript/fileName/CoreEncoder.cs: dfaed86e82ad12e6a2b6740a0fb35820 -> 
+  custom:scripting/monoscript/fileName/PNGRecorderSettings.cs: 79a421225358808ff14dd88c0355d1b6 -> 
+  custom:scripting/monoscript/fileName/AspectRatioPropertyDrawer.cs: 9f18568574138839573389bde3e660a7 -> 
+  custom:scripting/monoscript/fileName/ProResEncoder.cs: b375bf2d41e3d89081c3f2d1a0823bf3 -> 
+  custom:scripting/monoscript/fileName/CameraInput.cs: bf7e0df3caf9e500f6d1c98c99e165ba -> 
+  custom:scripting/monoscript/fileName/RecorderSettings.cs: bc3ef26ac157af28e5460886c0d5ef2e -> 
+  custom:scripting/monoscript/fileName/RecorderClipTimelineEditor.cs: 2995d9f50ebc9245c6e9bd75c56415fb -> 
+  custom:scripting/monoscript/fileName/EncoderSettingsAttribute.cs: 8352396dc11cff58c65c429fdb4fc67e -> 
+  custom:scripting/monoscript/fileName/MP4Recorder.cs: af531c4e1f6d23547da08837eb16b729 -> 
+  custom:scripting/monoscript/fileName/EncoderTypeUtilities.cs: a12c4c78a6cd4fb6b93180d59ad77be8 -> 
+  custom:scripting/monoscript/fileName/PooledBufferAsyncGPUReadback.cs: 2a4e50c5dda177306c9ec935763c4378 -> 
+  custom:scripting/monoscript/fileName/AnimationRecorder.cs: f749a4250195b5467bbf05e3a976b59f -> 
+  custom:scripting/precompiled-assembly-types:Unity.Recorder.Base: 3fec19fdf10e3518c41e41a932f2042f -> 
+  custom:scripting/monoscript/fileName/AnimationRecorderSettings.cs: 5cfb1544a40f93fe0ea879bb1361c877 -> 
+  custom:scripting/monoscript/fileName/RenderTextureSamplerSettings.cs: 68adab84706346f2ecbdfd649ca9cf61 -> 
+  custom:scripting/monoscript/fileName/RecordingContext.cs: af9af1e8b283703482ba133924b5585a -> 
+  custom:scripting/monoscript/fileName/RecorderSelector.cs: c3cd2caacd181d6eff54dc260c4a1ffb -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:scripting/monoscript/fileName/RecorderInput.cs: 88fd8d8fd71b34ed7298a01f6c2d2e40 -> 
+  custom:scripting/monoscript/fileName/RenderTextureSamplerPropertyDrawer.cs: b541817d9cc9b1341d2ddfa8823b718d -> 
+  custom:scripting/monoscript/fileName/RecorderSettingsAttribute.cs: ddd228b25da7ba2ac10d13e1efacc875 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/OutputPathDrawer.cs: cffc34c1be094e6caeb13ff3b26ca679 -> 
+  custom:scripting/monoscript/fileName/EditorVersionsHelper.cs: 3ad9098caeeff0295dba8c0911f5333a -> 
+  custom:scripting/monoscript/fileName/SettingAsset.cs: 7c3790954696ae83d71055079b387931 -> 
+  custom:scripting/monoscript/fileName/OutputResolution.cs: 31c632d97e9a69bcc2ef10f6feb5bf62 -> 
+  custom:scripting/monoscript/fileName/AccumulationSettingsPropertyDrawer.cs: bfc920db0de3c29c2967e88aac1c1027 -> 
+  custom:scripting/monoscript/fileName/AnimationInputSettingsPropertyDrawer.cs: ebe1771fecebe7a93badf6354f59c990 -> 
+  custom:scripting/monoscript/fileName/CoreEncoderSettings.cs: 2b5db1db3c1fa7de4175a7e143de3ce5 -> 
+  custom:scripting/monoscript/fileName/VisualListItem.cs: 90647cc400823b41df847a6cbfc29026 -> 
+  custom:scripting/monoscript/fileName/FrameRateProperyDrawer.cs: c478c798f5354f66af45b380be0629f9 -> 
+  custom:scripting/monoscript/fileName/InputSettingsSelectorDrawer.cs: bca46dd5b59e2f574c94bef4cdb878fb -> 
+  custom:scripting/monoscript/fileName/RecorderWindow.cs: 553a30d64d5ef1dcad6b00b4eeeb3829 -> 
+  custom:scripting/monoscript/fileName/AOVCameraInputSettings.cs: 4d2fdf1142ce53d73cb43d39944ba516 -> 
+  custom:scripting/monoscript/fileName/EnumProperyDrawer.cs: 90647cc400823b41df847a6cbfc29026 -> 
+  custom:scripting/monoscript/fileName/AOVImageInputSelector.cs: b741d8d3a7cbb503c5bdf23d7e6792db -> 
+  custom:scripting/monoscript/fileName/CoreEncoderSettingsPropertyDrawer.cs: c8bdf3420d844fd4604c0d0cf3815355 -> 
+  custom:scripting/monoscript/fileName/GifEncoderSettings.cs: 812ca6afdf48b830953d76adab9d4030 -> 
+  custom:scripting/monoscript/fileName/GIFRecorderSettingsEditor.cs: 4d0f46bcf58d188895fabae5334995ae -> 
+  custom:scripting/monoscript/fileName/IEncoder.cs: 007c2ef621b0d92b5a7a6bae91d26090 -> 
+  custom:scripting/monoscript/fileName/RecorderOptions.cs: 74782d297e80d8f56c0e05a7cde4e51d -> 
+  custom:scripting/precompiled-assembly-types:Unity.Recorder.Editor: cd22b836ef1ca10e7d8c91c9be46b4bf -> 
+  custom:scripting/monoscript/fileName/ProResEncoderSettingsPropertyDrawer.cs: 68c25e6d4459336217d4b9e22eb707b4 -> 
+  custom:scripting/monoscript/fileName/ImageRecorder.cs: b804c29bfc59a61db184c1d275fe4101 -> 
+  custom:scripting/monoscript/fileName/EditableLabel.cs: 4f8fa2c6092744ed6607a411e3f617c0 -> 
+  custom:scripting/monoscript/fileName/GameViewInput.cs: 596e7ffa2d11b2002176644af3247ea6 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/SerializedDictionnary.cs: 90647cc400823b41df847a6cbfc29026 -> 
+  custom:scripting/monoscript/fileName/HammersleySequence.cs: b06601f044912976f668045b7d4c79a8 -> 
+  custom:scripting/monoscript/fileName/_RecorderComponent.cs: 8c268d1df4e18643d83ea9c6eeba2d9f -> 
+  custom:scripting/precompiled-assembly-types:Assembly-CSharp: 3d2d404b19bbca97da8f42e3f9aa1ede -> defebb914bce85679585d705a2702bc4
+  custom:scripting/monoscript/fileName/IAccumulation.cs: 38dee62d444423165276e3254554d005 -> 
+  custom:scripting/monoscript/fileName/RecorderController.cs: 5760bd2995080b8d0d9d9e88ab8933c6 -> 
+  custom:scripting/monoscript/fileName/EXRRecorderSettings.cs: bf113df492cb5b25e11ec144a73c2f74 -> 
+========================================================================
+Received Prepare
+Caller must complete domain reload
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.375 seconds
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.879 seconds
+Domain Reload Profiling: 1253ms
+	BeginReloadAssembly (132ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (10ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (31ms)
+	RebuildCommonClasses (25ms)
+	RebuildNativeTypeToScriptingClass (9ms)
+	initialDomainReloadingComplete (21ms)
+	LoadAllAssembliesAndSetupDomain (187ms)
+		LoadAssemblies (231ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (22ms)
+			TypeCache.Refresh (8ms)
+				TypeCache.ScanAssembly (0ms)
+			ScanForSourceGeneratedMonoScriptInfo (8ms)
+			ResolveRequiredComponents (5ms)
+	FinalizeReload (879ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (342ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (5ms)
+			SetLoadedEditorAssemblies (4ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (56ms)
+			ProcessInitializeOnLoadAttributes (248ms)
+			ProcessInitializeOnLoadMethodAttributes (28ms)
+			AfterProcessingInitializeOnLoad (2ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (11ms)
+Refreshing native plugins compatible for Editor in 3.53 ms, found 7 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 4138 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 34 unused Assets / (0.5 MB). Loaded Objects now: 4635.
+Memory consumption went from 149.3 MB to 148.8 MB.
+Total: 3.258100 ms (FindLiveObjects: 0.279000 ms CreateObjectMapping: 0.117500 ms MarkObjects: 2.539300 ms  DeleteObjects: 0.321500 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:scripting/monoscript/fileName/WEBMRecorderSettingsEditor.cs: 5559c87f45d3b65fac8d5ac4ef5e81c8 -> 
+  custom:scripting/monoscript/fileName/UIElementHelper.cs: 9f9438adfe3361012ea6280d4cdb2df4 -> 
+  custom:scripting/monoscript/fileName/AOVCameraInput.cs: c23c8ce885672bc57e25263b3efd067a -> 
+  custom:scripting/monoscript/fileName/BaseTextureRecorder.cs: 90647cc400823b41df847a6cbfc29026 -> 
+  custom:scripting/monoscript/fileName/Recorder.cs: a7e319d512627774f8215ba0b76f0bcb -> 
+  custom:scripting/monoscript/fileName/AudioRecorder.cs: 89550121570f22445b4a1b28daea3cf9 -> 
+  custom:scripting/monoscript/fileName/PanelSplitter.cs: 5ff6c6e385b6b12ca322a9c92ac6f371 -> 
+  custom:scripting/monoscript/fileName/ImageRecorderSettings.cs: a7ab05fac9382c03607c40fe73956ed6 -> 
+  custom:scripting/monoscript/fileName/RecorderClip.cs: 897017f45cb3c30f306724d1fa17a8fe -> 
+  custom:scripting/monoscript/fileName/GIFRecorderSettings.cs: 979f88ae1e7731daed242ab2fdebbc0e -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:scripting/monoscript/fileName/MovieRecorder.cs: 024785cf83e1399f425b2aa115d22e2b -> 
+  custom:scripting/monoscript/fileName/RecorderControllerSettingsPresetEditor.cs: 49aed206ae65ed5ac6b420f7104cd52d -> 
+  custom:scripting/monoscript/fileName/AudioInput.cs: 499e96d8f0b35d362bd956c0975bb873 -> 
+  custom:scripting/monoscript/fileName/WEBMRecorderSettings.cs: c176c43abbe456aeea55c2aef862801b -> 
+  custom:scripting/monoscript/fileName/RecorderControllerSettingsPreset.cs: 78b391c1384ac60213ef58d50e78d553 -> 
+  custom:scripting/monoscript/fileName/GameViewInputSettings.cs: a7ae22123f532f5bbcb39c654c998b57 -> 
+  custom:scripting/monoscript/fileName/GameViewInputPropertyDrawer.cs: ae2c8a99c5e33d3d1ffc8232415130e8 -> 
+  custom:scripting/monoscript/fileName/Camera360Input.cs: dc473b118c57e0734b0cd3476e333c06 -> 
+  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
+  custom:scripting/monoscript/fileName/RecorderPreferencesSettingsProvider.cs: d92d314b87f7c2170e267636ebf38224 -> 
+  custom:scripting/monoscript/fileName/RecorderBindings.cs: ac25db5b587307cfea909607f62e5641 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:scripting/monoscript/fileName/GIFWrapper.cs: 6ef8898a12699129e8f81f06a649cad1 -> 
+  custom:scripting/monoscript/fileName/SceneHook.cs: 80fa8928b499d44515dd60e0bc895128 -> 
+  custom:scripting/monoscript/fileName/AnimationInput.cs: e810137278708a698c5ccddaeb1a1e64 -> 
+  custom:scripting/monoscript/fileName/OutputResolutionPropertyDrawer.cs: 0e33ffdf424417a2e685685cfc04d4b1 -> 
+  custom:scripting/monoscript/fileName/EnumHelper.cs: 117b5609cc2a1ae41785cd0c8767815f -> 
+  custom:scripting/monoscript/fileName/OutputPath.cs: ee51fcffcd8929d224a5e3fb152d5f62 -> 
+  custom:scripting/monoscript/fileName/FileNameGeneratorDrawer.cs: a3ea71dec141084df9b7ffa19c11e2cb -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:scripting/monoscript/fileName/RecorderPreferencesWindowGUIScope.cs: 7a2eba6fcb6829ea8b200991a02c9c06 -> 
+  custom:scripting/monoscript/fileName/AspectRatio.cs: 18e3efa554f8258b676d4de53e38b642 -> 
+  custom:scripting/monoscript/fileName/CameraInputSettings.cs: 6738f6dd994f658d2cbf6f5f3ba05a0e -> 
+  custom:scripting/monoscript/fileName/RefHandle.cs: 90647cc400823b41df847a6cbfc29026 -> 
+  custom:scripting/monoscript/fileName/CameraCapture.cs: c6dcba1380d9a4fa09f4e36182a45a73 -> 
+  custom:scripting/monoscript/fileName/RecorderControllerSettings.cs: 989e0caa64af9b76551d4ff6bd15f598 -> 
+  custom:scripting/monoscript/fileName/TargetedPropertyDrawer.cs: 90647cc400823b41df847a6cbfc29026 -> 
+  custom:scripting/monoscript/fileName/MovieRecorderSettings.cs: 02a667a67b113b1f65e3fcadcc882513 -> 
+  custom:scripting/monoscript/fileName/RenderTextureInputSettings.cs: ebca820667a63031a7597db85d26451a -> 
+  custom:scripting/monoscript/fileName/ImageRecorderEditor.cs: d3134ae4c1dfd8e056bace11130b7692 -> 
+  custom:scripting/monoscript/fileName/ProResEncoderSettings.cs: 4aca03881946a7fe9acacf199434009e -> 
+  custom:scripting/monoscript/fileName/_FrameRequestComponent.cs: b34f171daaafc65da55ea68e2ed89f2b -> 
+  custom:scripting/monoscript/fileName/RenderTextureInput.cs: 5dea77837ae3c82bb14643cd82dc06dc -> 
+  custom:scripting/monoscript/fileName/RecorderAnalytics.cs: 0fa40093f6ac3fe75e92d746d563e5ee -> 
+  custom:scripting/monoscript/fileName/MP4RecorderSettingsEditor.cs: 68a64b16a7961d71fa7286fd1f782e9b -> 
+  custom:scripting/monoscript/fileName/RecorderBindingsEditor.cs: f7451a0e1cea6404b2976d2b2c42e273 -> 
+  custom:scripting/monoscript/fileName/BaseRenderTextureInput.cs: 5dc13661a5a0dca5d09ca211933a44e2 -> 
+  custom:scripting/monoscript/fileName/StatusBarHelper.cs: da04a6ed046f8a62f416d5d3ea415bef -> 
+  custom:scripting/precompiled-assembly-types:Unity.Recorder: bd5378c99f6216e06dd6e2c2a60a86a4 -> 
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:scripting/monoscript/fileName/Camera360InputSettings.cs: 3d5eaf1cb3a9df6f9d1d52f3c3018c46 -> 
+  custom:scripting/monoscript/fileName/PNGRecorderSettingsEditor.cs: 4970e6657bb34f7efc2c7d8168c7358b -> 
+  custom:scripting/monoscript/fileName/ImageHeightSelector.cs: d1a7972bf1d79d90f09ab23c718afe39 -> 
+  custom:scripting/monoscript/fileName/AnimationInputSettings.cs: d64a99ebbd13660e9264cb4111ab9832 -> 
+  custom:scripting/monoscript/fileName/MP4RecorderSettings.cs: 551f5535c05b86d6ee91684eced14987 -> 
+  custom:scripting/monoscript/fileName/RecorderPreferencesSettings.cs: 761b0a55fc5e50239a1d0c4bfc968274 -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:scripting/monoscript/fileName/RecorderSettingsPrefsEditor.cs: ba9e697f1d269c2c960a41bc543fa408 -> 
+  custom:scripting/monoscript/fileName/ProResWrapper.cs: 712515ef615766c98115c6a20d85d6c8 -> 
+  custom:scripting/monoscript/fileName/RecordModePropertyDrawer.cs: 165332db07362bbcab2d8dc6d1e1dfda -> 
+  custom:scripting/monoscript/fileName/ImageInputSettings.cs: 98a2aedd167d40f01804b04845eeaf15 -> 
+  custom:scripting/monoscript/fileName/SerializableObjHelper.cs: f19f181f3f05e8e393225dd7030fb66a -> 
+  custom:scripting/monoscript/fileName/InputPropertyDrawer.cs: 90647cc400823b41df847a6cbfc29026 -> 
+  custom:scripting/monoscript/fileName/AudioInputSettings.cs: a2c930fca1dd5e27705fbacf39727bb4 -> 
+  custom:scripting/monoscript/fileName/InputSettings.cs: 35c56ce5488c6b464726305dcbd33b3d -> 
+  custom:scripting/monoscript/fileName/RecorderEditor.cs: 736e59ba52eea987abc47f36a836e575 -> 
+  custom:scripting/monoscript/fileName/AudioRecorderSettings.cs: 0b00f2c93558486cc61a06f270f43fea -> 
+  custom:scripting/monoscript/fileName/RecordersInventory.cs: fb714c8df18f9b7fc7f3361f604ae3dc -> 
+  custom:scripting/monoscript/fileName/BaseFCRecorderSettings.cs: fab928553cedb8703ac192d6cf7b6294 -> 
+  custom:scripting/monoscript/fileName/AOVRecorderSettings.cs: cdc731153cd2f1f739300a28ea6a6608 -> 
+  custom:scripting/monoscript/fileName/EXRCompressionTypeDrawer.cs: 301cb614ecf84a4dab346c5f76ea2016 -> 
+  custom:scripting/monoscript/fileName/AOVRecorder.cs: c53e83f1863b3ea80b6df3885cdb8c82 -> 
+  custom:scripting/monoscript/fileName/IEncoderSettings.cs: c7d04fadacf538db841606cc656ae724 -> 
+  custom:scripting/monoscript/fileName/ShutterProfileTypePropertyDrawer.cs: 18a32c647eca27716eabcb5a44f00e32 -> 
+  custom:scripting/monoscript/fileName/MovieRecorderEditor.cs: eb00ddb8a76b8dfb7c88b7826a49d38b -> 
+  custom:scripting/monoscript/fileName/RenderTextureInputSettingsPropertyDrawer.cs: 809602b52454cd1e6229756218a8f453 -> 
+  custom:scripting/monoscript/fileName/RecorderPlayableBehaviour.cs: 80165a21f4cd0dda690f708a19d389bd -> 
+  custom:scripting/monoscript/fileName/GifEncoderSettingsPropertyDrawer.cs: b36c9a7eaaefccda514b23d7e14761ca -> 
+  custom:scripting/monoscript/fileName/PNGRecorder.cs: 08fd40f88cb6b18c96882f263639f57d -> 
+  custom:scripting/monoscript/fileName/CameraInputSettingsPropertyDrawer.cs: 91928abf1abf88be098cb088d896aec5 -> 
+  custom:scripting/monoscript/fileName/AudioRecorderEditor.cs: 565168dec291afe3fa470657cfc2c123 -> 
+  custom:scripting/monoscript/fileName/AOVRecorderEditor.cs: 5ca53ccd6d7645709639507726114395 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:scripting/monoscript/fileName/RecordingSession.cs: f3ad08157c278a036224ca395f350890 -> 
+  custom:scripting/monoscript/fileName/GameViewSize.cs: f6128a6515fcafce6db32fcdfa107254 -> 
+  custom:scripting/monoscript/fileName/UnityHelpers.cs: b3e077029b574be508585124a9d839ef -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:scripting/monoscript/fileName/GIFRecorder.cs: c00ece885699fb9084deaccd3eb27518 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:scripting/monoscript/fileName/EXRRecorder.cs: 3f576ce8ddd959d51a4d7ba1999ecdbb -> 
+  custom:scripting/monoscript/fileName/RenderTextureSampler.cs: 1a7b9abab9548e1054dc40d6e2fa0270 -> 
+  custom:scripting/monoscript/fileName/GifEncoder.cs: 40f336d5c5042a8a04556b4c5804a538 -> 
+  custom:scripting/monoscript/fileName/WEBMRecorder.cs: 391b6b920cfbc02401ea522620320c93 -> 
+  custom:scripting/monoscript/fileName/GenericRecorder.cs: 90647cc400823b41df847a6cbfc29026 -> 
+  custom:scripting/monoscript/fileName/ImageInputSelector.cs: f55822da877594150873922341be92b6 -> 
+  custom:scripting/monoscript/fileName/AnimationRecorderSettingsEditor.cs: db1294bf3d48be44b6e4b2f2cc100b02 -> 
+  custom:scripting/monoscript/fileName/RecorderTrack.cs: fac9638ece7eb7daaa1302fa170613fd -> 
+  custom:scripting/monoscript/fileName/InputSettingsSelector.cs: 499a4ec92267406782b5c4f3472d53b9 -> 
+  custom:scripting/monoscript/fileName/FileNameGenerator.cs: 5c8b6eb5291c3311189e0dfadac99363 -> 
+  custom:scripting/monoscript/fileName/RecorderItem.cs: b62d2fcb9547a248575727d8a1646db8 -> 
+  custom:scripting/monoscript/fileName/TextureFlipper.cs: 825b503b2ddab9cbd8ebbf3038075092 -> 
+  custom:scripting/monoscript/fileName/AccumulationSettings.cs: fb962f0c2333934b681b167574f5e1cd -> 
+  custom:scripting/monoscript/fileName/Camera360InputPropertyDrawer.cs: af647a2fe91bec98139246321cac865d -> 
+  custom:scripting/monoscript/fileName/RecorderClipEditor.cs: 947ad5ff1f968d7fc40767d187070964 -> 
+  custom:scripting/monoscript/fileName/EXRRecorderSettingsEditor.cs: c520a04c5f01331f2c8800e289ef6d6f -> 
+  custom:scripting/monoscript/fileName/CoreEncoder.cs: dfaed86e82ad12e6a2b6740a0fb35820 -> 
+  custom:scripting/monoscript/fileName/PNGRecorderSettings.cs: 79a421225358808ff14dd88c0355d1b6 -> 
+  custom:scripting/monoscript/fileName/AspectRatioPropertyDrawer.cs: 9f18568574138839573389bde3e660a7 -> 
+  custom:scripting/monoscript/fileName/ProResEncoder.cs: b375bf2d41e3d89081c3f2d1a0823bf3 -> 
+  custom:scripting/monoscript/fileName/CameraInput.cs: bf7e0df3caf9e500f6d1c98c99e165ba -> 
+  custom:scripting/monoscript/fileName/RecorderSettings.cs: bc3ef26ac157af28e5460886c0d5ef2e -> 
+  custom:scripting/monoscript/fileName/RecorderClipTimelineEditor.cs: 2995d9f50ebc9245c6e9bd75c56415fb -> 
+  custom:scripting/monoscript/fileName/EncoderSettingsAttribute.cs: 8352396dc11cff58c65c429fdb4fc67e -> 
+  custom:scripting/monoscript/fileName/MP4Recorder.cs: af531c4e1f6d23547da08837eb16b729 -> 
+  custom:scripting/monoscript/fileName/EncoderTypeUtilities.cs: a12c4c78a6cd4fb6b93180d59ad77be8 -> 
+  custom:scripting/monoscript/fileName/PooledBufferAsyncGPUReadback.cs: 2a4e50c5dda177306c9ec935763c4378 -> 
+  custom:scripting/monoscript/fileName/AnimationRecorder.cs: f749a4250195b5467bbf05e3a976b59f -> 
+  custom:scripting/precompiled-assembly-types:Unity.Recorder.Base: 3fec19fdf10e3518c41e41a932f2042f -> 
+  custom:scripting/monoscript/fileName/AnimationRecorderSettings.cs: 5cfb1544a40f93fe0ea879bb1361c877 -> 
+  custom:scripting/monoscript/fileName/RenderTextureSamplerSettings.cs: 68adab84706346f2ecbdfd649ca9cf61 -> 
+  custom:scripting/monoscript/fileName/RecordingContext.cs: af9af1e8b283703482ba133924b5585a -> 
+  custom:scripting/monoscript/fileName/RecorderSelector.cs: c3cd2caacd181d6eff54dc260c4a1ffb -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:scripting/monoscript/fileName/RecorderInput.cs: 88fd8d8fd71b34ed7298a01f6c2d2e40 -> 
+  custom:scripting/monoscript/fileName/RenderTextureSamplerPropertyDrawer.cs: b541817d9cc9b1341d2ddfa8823b718d -> 
+  custom:scripting/monoscript/fileName/RecorderSettingsAttribute.cs: ddd228b25da7ba2ac10d13e1efacc875 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/OutputPathDrawer.cs: cffc34c1be094e6caeb13ff3b26ca679 -> 
+  custom:scripting/monoscript/fileName/EditorVersionsHelper.cs: 3ad9098caeeff0295dba8c0911f5333a -> 
+  custom:scripting/monoscript/fileName/SettingAsset.cs: 7c3790954696ae83d71055079b387931 -> 
+  custom:scripting/monoscript/fileName/OutputResolution.cs: 31c632d97e9a69bcc2ef10f6feb5bf62 -> 
+  custom:scripting/monoscript/fileName/AccumulationSettingsPropertyDrawer.cs: bfc920db0de3c29c2967e88aac1c1027 -> 
+  custom:scripting/monoscript/fileName/AnimationInputSettingsPropertyDrawer.cs: ebe1771fecebe7a93badf6354f59c990 -> 
+  custom:scripting/monoscript/fileName/CoreEncoderSettings.cs: 2b5db1db3c1fa7de4175a7e143de3ce5 -> 
+  custom:scripting/monoscript/fileName/VisualListItem.cs: 90647cc400823b41df847a6cbfc29026 -> 
+  custom:scripting/monoscript/fileName/FrameRateProperyDrawer.cs: c478c798f5354f66af45b380be0629f9 -> 
+  custom:scripting/monoscript/fileName/InputSettingsSelectorDrawer.cs: bca46dd5b59e2f574c94bef4cdb878fb -> 
+  custom:scripting/monoscript/fileName/RecorderWindow.cs: 553a30d64d5ef1dcad6b00b4eeeb3829 -> 
+  custom:scripting/monoscript/fileName/AOVCameraInputSettings.cs: 4d2fdf1142ce53d73cb43d39944ba516 -> 
+  custom:scripting/monoscript/fileName/EnumProperyDrawer.cs: 90647cc400823b41df847a6cbfc29026 -> 
+  custom:scripting/monoscript/fileName/AOVImageInputSelector.cs: b741d8d3a7cbb503c5bdf23d7e6792db -> 
+  custom:scripting/monoscript/fileName/CoreEncoderSettingsPropertyDrawer.cs: c8bdf3420d844fd4604c0d0cf3815355 -> 
+  custom:scripting/monoscript/fileName/GifEncoderSettings.cs: 812ca6afdf48b830953d76adab9d4030 -> 
+  custom:scripting/monoscript/fileName/GIFRecorderSettingsEditor.cs: 4d0f46bcf58d188895fabae5334995ae -> 
+  custom:scripting/monoscript/fileName/IEncoder.cs: 007c2ef621b0d92b5a7a6bae91d26090 -> 
+  custom:scripting/monoscript/fileName/RecorderOptions.cs: 74782d297e80d8f56c0e05a7cde4e51d -> 
+  custom:scripting/precompiled-assembly-types:Unity.Recorder.Editor: cd22b836ef1ca10e7d8c91c9be46b4bf -> 
+  custom:scripting/monoscript/fileName/ProResEncoderSettingsPropertyDrawer.cs: 68c25e6d4459336217d4b9e22eb707b4 -> 
+  custom:scripting/monoscript/fileName/ImageRecorder.cs: b804c29bfc59a61db184c1d275fe4101 -> 
+  custom:scripting/monoscript/fileName/EditableLabel.cs: 4f8fa2c6092744ed6607a411e3f617c0 -> 
+  custom:scripting/monoscript/fileName/GameViewInput.cs: 596e7ffa2d11b2002176644af3247ea6 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/SerializedDictionnary.cs: 90647cc400823b41df847a6cbfc29026 -> 
+  custom:scripting/monoscript/fileName/HammersleySequence.cs: b06601f044912976f668045b7d4c79a8 -> 
+  custom:scripting/monoscript/fileName/_RecorderComponent.cs: 8c268d1df4e18643d83ea9c6eeba2d9f -> 
+  custom:scripting/precompiled-assembly-types:Assembly-CSharp: c978a119c871f2029ceff72634ca8a29 -> defebb914bce85679585d705a2702bc4
+  custom:scripting/monoscript/fileName/IAccumulation.cs: 38dee62d444423165276e3254554d005 -> 
+  custom:scripting/monoscript/fileName/RecorderController.cs: 5760bd2995080b8d0d9d9e88ab8933c6 -> 
+  custom:scripting/monoscript/fileName/EXRRecorderSettings.cs: bf113df492cb5b25e11ec144a73c2f74 -> 
+========================================================================
+Received Prepare
+Caller must complete domain reload
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.360 seconds
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.037 seconds
+Domain Reload Profiling: 1397ms
+	BeginReloadAssembly (130ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (10ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (31ms)
+	RebuildCommonClasses (26ms)
+	RebuildNativeTypeToScriptingClass (11ms)
+	initialDomainReloadingComplete (21ms)
+	LoadAllAssembliesAndSetupDomain (171ms)
+		LoadAssemblies (224ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (11ms)
+			TypeCache.Refresh (4ms)
+				TypeCache.ScanAssembly (0ms)
+			ScanForSourceGeneratedMonoScriptInfo (0ms)
+			ResolveRequiredComponents (5ms)
+	FinalizeReload (1037ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (510ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (8ms)
+			SetLoadedEditorAssemblies (7ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (86ms)
+			ProcessInitializeOnLoadAttributes (366ms)
+			ProcessInitializeOnLoadMethodAttributes (39ms)
+			AfterProcessingInitializeOnLoad (4ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (16ms)
+Refreshing native plugins compatible for Editor in 6.39 ms, found 7 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 4138 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 33 unused Assets / (0.5 MB). Loaded Objects now: 4639.
+Memory consumption went from 149.3 MB to 148.8 MB.
+Total: 4.977500 ms (FindLiveObjects: 0.751000 ms CreateObjectMapping: 0.133400 ms MarkObjects: 3.755900 ms  DeleteObjects: 0.335400 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:scripting/monoscript/fileName/WEBMRecorderSettingsEditor.cs: 5559c87f45d3b65fac8d5ac4ef5e81c8 -> 
+  custom:scripting/monoscript/fileName/UIElementHelper.cs: 9f9438adfe3361012ea6280d4cdb2df4 -> 
+  custom:scripting/monoscript/fileName/AOVCameraInput.cs: c23c8ce885672bc57e25263b3efd067a -> 
+  custom:scripting/monoscript/fileName/BaseTextureRecorder.cs: 90647cc400823b41df847a6cbfc29026 -> 
+  custom:scripting/monoscript/fileName/Recorder.cs: a7e319d512627774f8215ba0b76f0bcb -> 
+  custom:scripting/monoscript/fileName/AudioRecorder.cs: 89550121570f22445b4a1b28daea3cf9 -> 
+  custom:scripting/monoscript/fileName/PanelSplitter.cs: 5ff6c6e385b6b12ca322a9c92ac6f371 -> 
+  custom:scripting/monoscript/fileName/ImageRecorderSettings.cs: a7ab05fac9382c03607c40fe73956ed6 -> 
+  custom:scripting/monoscript/fileName/RecorderClip.cs: 897017f45cb3c30f306724d1fa17a8fe -> 
+  custom:scripting/monoscript/fileName/GIFRecorderSettings.cs: 979f88ae1e7731daed242ab2fdebbc0e -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:scripting/monoscript/fileName/MovieRecorder.cs: 024785cf83e1399f425b2aa115d22e2b -> 
+  custom:scripting/monoscript/fileName/RecorderControllerSettingsPresetEditor.cs: 49aed206ae65ed5ac6b420f7104cd52d -> 
+  custom:scripting/monoscript/fileName/AudioInput.cs: 499e96d8f0b35d362bd956c0975bb873 -> 
+  custom:scripting/monoscript/fileName/WEBMRecorderSettings.cs: c176c43abbe456aeea55c2aef862801b -> 
+  custom:scripting/monoscript/fileName/RecorderControllerSettingsPreset.cs: 78b391c1384ac60213ef58d50e78d553 -> 
+  custom:scripting/monoscript/fileName/GameViewInputSettings.cs: a7ae22123f532f5bbcb39c654c998b57 -> 
+  custom:scripting/monoscript/fileName/GameViewInputPropertyDrawer.cs: ae2c8a99c5e33d3d1ffc8232415130e8 -> 
+  custom:scripting/monoscript/fileName/Camera360Input.cs: dc473b118c57e0734b0cd3476e333c06 -> 
+  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
+  custom:scripting/monoscript/fileName/RecorderPreferencesSettingsProvider.cs: d92d314b87f7c2170e267636ebf38224 -> 
+  custom:scripting/monoscript/fileName/RecorderBindings.cs: ac25db5b587307cfea909607f62e5641 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:scripting/monoscript/fileName/GIFWrapper.cs: 6ef8898a12699129e8f81f06a649cad1 -> 
+  custom:scripting/monoscript/fileName/SceneHook.cs: 80fa8928b499d44515dd60e0bc895128 -> 
+  custom:scripting/monoscript/fileName/AnimationInput.cs: e810137278708a698c5ccddaeb1a1e64 -> 
+  custom:scripting/monoscript/fileName/OutputResolutionPropertyDrawer.cs: 0e33ffdf424417a2e685685cfc04d4b1 -> 
+  custom:scripting/monoscript/fileName/EnumHelper.cs: 117b5609cc2a1ae41785cd0c8767815f -> 
+  custom:scripting/monoscript/fileName/OutputPath.cs: ee51fcffcd8929d224a5e3fb152d5f62 -> 
+  custom:scripting/monoscript/fileName/FileNameGeneratorDrawer.cs: a3ea71dec141084df9b7ffa19c11e2cb -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:scripting/monoscript/fileName/RecorderPreferencesWindowGUIScope.cs: 7a2eba6fcb6829ea8b200991a02c9c06 -> 
+  custom:scripting/monoscript/fileName/AspectRatio.cs: 18e3efa554f8258b676d4de53e38b642 -> 
+  custom:scripting/monoscript/fileName/CameraInputSettings.cs: 6738f6dd994f658d2cbf6f5f3ba05a0e -> 
+  custom:scripting/monoscript/fileName/RefHandle.cs: 90647cc400823b41df847a6cbfc29026 -> 
+  custom:scripting/monoscript/fileName/CameraCapture.cs: c6dcba1380d9a4fa09f4e36182a45a73 -> 
+  custom:scripting/monoscript/fileName/RecorderControllerSettings.cs: 989e0caa64af9b76551d4ff6bd15f598 -> 
+  custom:scripting/monoscript/fileName/TargetedPropertyDrawer.cs: 90647cc400823b41df847a6cbfc29026 -> 
+  custom:scripting/monoscript/fileName/MovieRecorderSettings.cs: 02a667a67b113b1f65e3fcadcc882513 -> 
+  custom:scripting/monoscript/fileName/RenderTextureInputSettings.cs: ebca820667a63031a7597db85d26451a -> 
+  custom:scripting/monoscript/fileName/ImageRecorderEditor.cs: d3134ae4c1dfd8e056bace11130b7692 -> 
+  custom:scripting/monoscript/fileName/ProResEncoderSettings.cs: 4aca03881946a7fe9acacf199434009e -> 
+  custom:scripting/monoscript/fileName/_FrameRequestComponent.cs: b34f171daaafc65da55ea68e2ed89f2b -> 
+  custom:scripting/monoscript/fileName/RenderTextureInput.cs: 5dea77837ae3c82bb14643cd82dc06dc -> 
+  custom:scripting/monoscript/fileName/RecorderAnalytics.cs: 0fa40093f6ac3fe75e92d746d563e5ee -> 
+  custom:scripting/monoscript/fileName/MP4RecorderSettingsEditor.cs: 68a64b16a7961d71fa7286fd1f782e9b -> 
+  custom:scripting/monoscript/fileName/RecorderBindingsEditor.cs: f7451a0e1cea6404b2976d2b2c42e273 -> 
+  custom:scripting/monoscript/fileName/BaseRenderTextureInput.cs: 5dc13661a5a0dca5d09ca211933a44e2 -> 
+  custom:scripting/monoscript/fileName/StatusBarHelper.cs: da04a6ed046f8a62f416d5d3ea415bef -> 
+  custom:scripting/precompiled-assembly-types:Unity.Recorder: bd5378c99f6216e06dd6e2c2a60a86a4 -> 
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:scripting/monoscript/fileName/Camera360InputSettings.cs: 3d5eaf1cb3a9df6f9d1d52f3c3018c46 -> 
+  custom:scripting/monoscript/fileName/PNGRecorderSettingsEditor.cs: 4970e6657bb34f7efc2c7d8168c7358b -> 
+  custom:scripting/monoscript/fileName/ImageHeightSelector.cs: d1a7972bf1d79d90f09ab23c718afe39 -> 
+  custom:scripting/monoscript/fileName/AnimationInputSettings.cs: d64a99ebbd13660e9264cb4111ab9832 -> 
+  custom:scripting/monoscript/fileName/MP4RecorderSettings.cs: 551f5535c05b86d6ee91684eced14987 -> 
+  custom:scripting/monoscript/fileName/RecorderPreferencesSettings.cs: 761b0a55fc5e50239a1d0c4bfc968274 -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:scripting/monoscript/fileName/RecorderSettingsPrefsEditor.cs: ba9e697f1d269c2c960a41bc543fa408 -> 
+  custom:scripting/monoscript/fileName/ProResWrapper.cs: 712515ef615766c98115c6a20d85d6c8 -> 
+  custom:scripting/monoscript/fileName/RecordModePropertyDrawer.cs: 165332db07362bbcab2d8dc6d1e1dfda -> 
+  custom:scripting/monoscript/fileName/ImageInputSettings.cs: 98a2aedd167d40f01804b04845eeaf15 -> 
+  custom:scripting/monoscript/fileName/SerializableObjHelper.cs: f19f181f3f05e8e393225dd7030fb66a -> 
+  custom:scripting/monoscript/fileName/InputPropertyDrawer.cs: 90647cc400823b41df847a6cbfc29026 -> 
+  custom:scripting/monoscript/fileName/AudioInputSettings.cs: a2c930fca1dd5e27705fbacf39727bb4 -> 
+  custom:scripting/monoscript/fileName/InputSettings.cs: 35c56ce5488c6b464726305dcbd33b3d -> 
+  custom:scripting/monoscript/fileName/RecorderEditor.cs: 736e59ba52eea987abc47f36a836e575 -> 
+  custom:scripting/monoscript/fileName/AudioRecorderSettings.cs: 0b00f2c93558486cc61a06f270f43fea -> 
+  custom:scripting/monoscript/fileName/RecordersInventory.cs: fb714c8df18f9b7fc7f3361f604ae3dc -> 
+  custom:scripting/monoscript/fileName/BaseFCRecorderSettings.cs: fab928553cedb8703ac192d6cf7b6294 -> 
+  custom:scripting/monoscript/fileName/AOVRecorderSettings.cs: cdc731153cd2f1f739300a28ea6a6608 -> 
+  custom:scripting/monoscript/fileName/EXRCompressionTypeDrawer.cs: 301cb614ecf84a4dab346c5f76ea2016 -> 
+  custom:scripting/monoscript/fileName/AOVRecorder.cs: c53e83f1863b3ea80b6df3885cdb8c82 -> 
+  custom:scripting/monoscript/fileName/IEncoderSettings.cs: c7d04fadacf538db841606cc656ae724 -> 
+  custom:scripting/monoscript/fileName/ShutterProfileTypePropertyDrawer.cs: 18a32c647eca27716eabcb5a44f00e32 -> 
+  custom:scripting/monoscript/fileName/MovieRecorderEditor.cs: eb00ddb8a76b8dfb7c88b7826a49d38b -> 
+  custom:scripting/monoscript/fileName/RenderTextureInputSettingsPropertyDrawer.cs: 809602b52454cd1e6229756218a8f453 -> 
+  custom:scripting/monoscript/fileName/RecorderPlayableBehaviour.cs: 80165a21f4cd0dda690f708a19d389bd -> 
+  custom:scripting/monoscript/fileName/GifEncoderSettingsPropertyDrawer.cs: b36c9a7eaaefccda514b23d7e14761ca -> 
+  custom:scripting/monoscript/fileName/PNGRecorder.cs: 08fd40f88cb6b18c96882f263639f57d -> 
+  custom:scripting/monoscript/fileName/CameraInputSettingsPropertyDrawer.cs: 91928abf1abf88be098cb088d896aec5 -> 
+  custom:scripting/monoscript/fileName/AudioRecorderEditor.cs: 565168dec291afe3fa470657cfc2c123 -> 
+  custom:scripting/monoscript/fileName/AOVRecorderEditor.cs: 5ca53ccd6d7645709639507726114395 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:scripting/monoscript/fileName/RecordingSession.cs: f3ad08157c278a036224ca395f350890 -> 
+  custom:scripting/monoscript/fileName/GameViewSize.cs: f6128a6515fcafce6db32fcdfa107254 -> 
+  custom:scripting/monoscript/fileName/UnityHelpers.cs: b3e077029b574be508585124a9d839ef -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:scripting/monoscript/fileName/GIFRecorder.cs: c00ece885699fb9084deaccd3eb27518 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:scripting/monoscript/fileName/EXRRecorder.cs: 3f576ce8ddd959d51a4d7ba1999ecdbb -> 
+  custom:scripting/monoscript/fileName/RenderTextureSampler.cs: 1a7b9abab9548e1054dc40d6e2fa0270 -> 
+  custom:scripting/monoscript/fileName/GifEncoder.cs: 40f336d5c5042a8a04556b4c5804a538 -> 
+  custom:scripting/monoscript/fileName/WEBMRecorder.cs: 391b6b920cfbc02401ea522620320c93 -> 
+  custom:scripting/monoscript/fileName/GenericRecorder.cs: 90647cc400823b41df847a6cbfc29026 -> 
+  custom:scripting/monoscript/fileName/ImageInputSelector.cs: f55822da877594150873922341be92b6 -> 
+  custom:scripting/monoscript/fileName/AnimationRecorderSettingsEditor.cs: db1294bf3d48be44b6e4b2f2cc100b02 -> 
+  custom:scripting/monoscript/fileName/RecorderTrack.cs: fac9638ece7eb7daaa1302fa170613fd -> 
+  custom:scripting/monoscript/fileName/InputSettingsSelector.cs: 499a4ec92267406782b5c4f3472d53b9 -> 
+  custom:scripting/monoscript/fileName/FileNameGenerator.cs: 5c8b6eb5291c3311189e0dfadac99363 -> 
+  custom:scripting/monoscript/fileName/RecorderItem.cs: b62d2fcb9547a248575727d8a1646db8 -> 
+  custom:scripting/monoscript/fileName/TextureFlipper.cs: 825b503b2ddab9cbd8ebbf3038075092 -> 
+  custom:scripting/monoscript/fileName/AccumulationSettings.cs: fb962f0c2333934b681b167574f5e1cd -> 
+  custom:scripting/monoscript/fileName/Camera360InputPropertyDrawer.cs: af647a2fe91bec98139246321cac865d -> 
+  custom:scripting/monoscript/fileName/RecorderClipEditor.cs: 947ad5ff1f968d7fc40767d187070964 -> 
+  custom:scripting/monoscript/fileName/EXRRecorderSettingsEditor.cs: c520a04c5f01331f2c8800e289ef6d6f -> 
+  custom:scripting/monoscript/fileName/CoreEncoder.cs: dfaed86e82ad12e6a2b6740a0fb35820 -> 
+  custom:scripting/monoscript/fileName/PNGRecorderSettings.cs: 79a421225358808ff14dd88c0355d1b6 -> 
+  custom:scripting/monoscript/fileName/AspectRatioPropertyDrawer.cs: 9f18568574138839573389bde3e660a7 -> 
+  custom:scripting/monoscript/fileName/ProResEncoder.cs: b375bf2d41e3d89081c3f2d1a0823bf3 -> 
+  custom:scripting/monoscript/fileName/CameraInput.cs: bf7e0df3caf9e500f6d1c98c99e165ba -> 
+  custom:scripting/monoscript/fileName/RecorderSettings.cs: bc3ef26ac157af28e5460886c0d5ef2e -> 
+  custom:scripting/monoscript/fileName/RecorderClipTimelineEditor.cs: 2995d9f50ebc9245c6e9bd75c56415fb -> 
+  custom:scripting/monoscript/fileName/EncoderSettingsAttribute.cs: 8352396dc11cff58c65c429fdb4fc67e -> 
+  custom:scripting/monoscript/fileName/MP4Recorder.cs: af531c4e1f6d23547da08837eb16b729 -> 
+  custom:scripting/monoscript/fileName/EncoderTypeUtilities.cs: a12c4c78a6cd4fb6b93180d59ad77be8 -> 
+  custom:scripting/monoscript/fileName/PooledBufferAsyncGPUReadback.cs: 2a4e50c5dda177306c9ec935763c4378 -> 
+  custom:scripting/monoscript/fileName/AnimationRecorder.cs: f749a4250195b5467bbf05e3a976b59f -> 
+  custom:scripting/precompiled-assembly-types:Unity.Recorder.Base: 3fec19fdf10e3518c41e41a932f2042f -> 
+  custom:scripting/monoscript/fileName/AnimationRecorderSettings.cs: 5cfb1544a40f93fe0ea879bb1361c877 -> 
+  custom:scripting/monoscript/fileName/RenderTextureSamplerSettings.cs: 68adab84706346f2ecbdfd649ca9cf61 -> 
+  custom:scripting/monoscript/fileName/RecordingContext.cs: af9af1e8b283703482ba133924b5585a -> 
+  custom:scripting/monoscript/fileName/RecorderSelector.cs: c3cd2caacd181d6eff54dc260c4a1ffb -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:scripting/monoscript/fileName/RecorderInput.cs: 88fd8d8fd71b34ed7298a01f6c2d2e40 -> 
+  custom:scripting/monoscript/fileName/RenderTextureSamplerPropertyDrawer.cs: b541817d9cc9b1341d2ddfa8823b718d -> 
+  custom:scripting/monoscript/fileName/RecorderSettingsAttribute.cs: ddd228b25da7ba2ac10d13e1efacc875 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/OutputPathDrawer.cs: cffc34c1be094e6caeb13ff3b26ca679 -> 
+  custom:scripting/monoscript/fileName/EditorVersionsHelper.cs: 3ad9098caeeff0295dba8c0911f5333a -> 
+  custom:scripting/monoscript/fileName/SettingAsset.cs: 7c3790954696ae83d71055079b387931 -> 
+  custom:scripting/monoscript/fileName/OutputResolution.cs: 31c632d97e9a69bcc2ef10f6feb5bf62 -> 
+  custom:scripting/monoscript/fileName/AccumulationSettingsPropertyDrawer.cs: bfc920db0de3c29c2967e88aac1c1027 -> 
+  custom:scripting/monoscript/fileName/AnimationInputSettingsPropertyDrawer.cs: ebe1771fecebe7a93badf6354f59c990 -> 
+  custom:scripting/monoscript/fileName/CoreEncoderSettings.cs: 2b5db1db3c1fa7de4175a7e143de3ce5 -> 
+  custom:scripting/monoscript/fileName/VisualListItem.cs: 90647cc400823b41df847a6cbfc29026 -> 
+  custom:scripting/monoscript/fileName/FrameRateProperyDrawer.cs: c478c798f5354f66af45b380be0629f9 -> 
+  custom:scripting/monoscript/fileName/InputSettingsSelectorDrawer.cs: bca46dd5b59e2f574c94bef4cdb878fb -> 
+  custom:scripting/monoscript/fileName/RecorderWindow.cs: 553a30d64d5ef1dcad6b00b4eeeb3829 -> 
+  custom:scripting/monoscript/fileName/AOVCameraInputSettings.cs: 4d2fdf1142ce53d73cb43d39944ba516 -> 
+  custom:scripting/monoscript/fileName/EnumProperyDrawer.cs: 90647cc400823b41df847a6cbfc29026 -> 
+  custom:scripting/monoscript/fileName/AOVImageInputSelector.cs: b741d8d3a7cbb503c5bdf23d7e6792db -> 
+  custom:scripting/monoscript/fileName/CoreEncoderSettingsPropertyDrawer.cs: c8bdf3420d844fd4604c0d0cf3815355 -> 
+  custom:scripting/monoscript/fileName/GifEncoderSettings.cs: 812ca6afdf48b830953d76adab9d4030 -> 
+  custom:scripting/monoscript/fileName/GIFRecorderSettingsEditor.cs: 4d0f46bcf58d188895fabae5334995ae -> 
+  custom:scripting/monoscript/fileName/IEncoder.cs: 007c2ef621b0d92b5a7a6bae91d26090 -> 
+  custom:scripting/monoscript/fileName/RecorderOptions.cs: 74782d297e80d8f56c0e05a7cde4e51d -> 
+  custom:scripting/precompiled-assembly-types:Unity.Recorder.Editor: cd22b836ef1ca10e7d8c91c9be46b4bf -> 
+  custom:scripting/monoscript/fileName/ProResEncoderSettingsPropertyDrawer.cs: 68c25e6d4459336217d4b9e22eb707b4 -> 
+  custom:scripting/monoscript/fileName/ImageRecorder.cs: b804c29bfc59a61db184c1d275fe4101 -> 
+  custom:scripting/monoscript/fileName/EditableLabel.cs: 4f8fa2c6092744ed6607a411e3f617c0 -> 
+  custom:scripting/monoscript/fileName/GameViewInput.cs: 596e7ffa2d11b2002176644af3247ea6 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/SerializedDictionnary.cs: 90647cc400823b41df847a6cbfc29026 -> 
+  custom:scripting/monoscript/fileName/HammersleySequence.cs: b06601f044912976f668045b7d4c79a8 -> 
+  custom:scripting/monoscript/fileName/_RecorderComponent.cs: 8c268d1df4e18643d83ea9c6eeba2d9f -> 
+  custom:scripting/precompiled-assembly-types:Assembly-CSharp: c978a119c871f2029ceff72634ca8a29 -> defebb914bce85679585d705a2702bc4
+  custom:scripting/monoscript/fileName/IAccumulation.cs: 38dee62d444423165276e3254554d005 -> 
+  custom:scripting/monoscript/fileName/RecorderController.cs: 5760bd2995080b8d0d9d9e88ab8933c6 -> 
+  custom:scripting/monoscript/fileName/EXRRecorderSettings.cs: bf113df492cb5b25e11ec144a73c2f74 -> 
+========================================================================
+Received Prepare
+Caller must complete domain reload
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.392 seconds
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.966 seconds
+Domain Reload Profiling: 1358ms
+	BeginReloadAssembly (133ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (11ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (32ms)
+	RebuildCommonClasses (30ms)
+	RebuildNativeTypeToScriptingClass (9ms)
+	initialDomainReloadingComplete (22ms)
+	LoadAllAssembliesAndSetupDomain (197ms)
+		LoadAssemblies (238ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (26ms)
+			TypeCache.Refresh (8ms)
+				TypeCache.ScanAssembly (0ms)
+			ScanForSourceGeneratedMonoScriptInfo (9ms)
+			ResolveRequiredComponents (8ms)
+	FinalizeReload (967ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (386ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (7ms)
+			SetLoadedEditorAssemblies (6ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (81ms)
+			ProcessInitializeOnLoadAttributes (261ms)
+			ProcessInitializeOnLoadMethodAttributes (29ms)
+			AfterProcessingInitializeOnLoad (2ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (12ms)
+Refreshing native plugins compatible for Editor in 3.49 ms, found 7 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 4132 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 39 unused Assets / (0.5 MB). Loaded Objects now: 4637.
+Memory consumption went from 149.2 MB to 148.7 MB.
+Total: 3.429000 ms (FindLiveObjects: 0.329300 ms CreateObjectMapping: 0.245700 ms MarkObjects: 2.546200 ms  DeleteObjects: 0.306700 ms)
+
+Prepare: number of updated asset objects reloaded= 1
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:scripting/monoscript/fileName/WEBMRecorderSettingsEditor.cs: 5559c87f45d3b65fac8d5ac4ef5e81c8 -> 
+  custom:scripting/monoscript/fileName/UIElementHelper.cs: 9f9438adfe3361012ea6280d4cdb2df4 -> 
+  custom:scripting/monoscript/fileName/AOVCameraInput.cs: c23c8ce885672bc57e25263b3efd067a -> 
+  custom:scripting/monoscript/fileName/BaseTextureRecorder.cs: 90647cc400823b41df847a6cbfc29026 -> 
+  custom:scripting/monoscript/fileName/Recorder.cs: a7e319d512627774f8215ba0b76f0bcb -> 
+  custom:scripting/monoscript/fileName/AudioRecorder.cs: 89550121570f22445b4a1b28daea3cf9 -> 
+  custom:scripting/monoscript/fileName/PanelSplitter.cs: 5ff6c6e385b6b12ca322a9c92ac6f371 -> 
+  custom:scripting/monoscript/fileName/ImageRecorderSettings.cs: a7ab05fac9382c03607c40fe73956ed6 -> 
+  custom:scripting/monoscript/fileName/RecorderClip.cs: 897017f45cb3c30f306724d1fa17a8fe -> 
+  custom:scripting/monoscript/fileName/GIFRecorderSettings.cs: 979f88ae1e7731daed242ab2fdebbc0e -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:scripting/monoscript/fileName/MovieRecorder.cs: 024785cf83e1399f425b2aa115d22e2b -> 
+  custom:scripting/monoscript/fileName/RecorderControllerSettingsPresetEditor.cs: 49aed206ae65ed5ac6b420f7104cd52d -> 
+  custom:scripting/monoscript/fileName/AudioInput.cs: 499e96d8f0b35d362bd956c0975bb873 -> 
+  custom:scripting/monoscript/fileName/WEBMRecorderSettings.cs: c176c43abbe456aeea55c2aef862801b -> 
+  custom:scripting/monoscript/fileName/RecorderControllerSettingsPreset.cs: 78b391c1384ac60213ef58d50e78d553 -> 
+  custom:scripting/monoscript/fileName/GameViewInputSettings.cs: a7ae22123f532f5bbcb39c654c998b57 -> 
+  custom:scripting/monoscript/fileName/GameViewInputPropertyDrawer.cs: ae2c8a99c5e33d3d1ffc8232415130e8 -> 
+  custom:scripting/monoscript/fileName/Camera360Input.cs: dc473b118c57e0734b0cd3476e333c06 -> 
+  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
+  custom:scripting/monoscript/fileName/RecorderPreferencesSettingsProvider.cs: d92d314b87f7c2170e267636ebf38224 -> 
+  custom:scripting/monoscript/fileName/RecorderBindings.cs: ac25db5b587307cfea909607f62e5641 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:scripting/monoscript/fileName/GIFWrapper.cs: 6ef8898a12699129e8f81f06a649cad1 -> 
+  custom:scripting/monoscript/fileName/SceneHook.cs: 80fa8928b499d44515dd60e0bc895128 -> 
+  custom:scripting/monoscript/fileName/AnimationInput.cs: e810137278708a698c5ccddaeb1a1e64 -> 
+  custom:scripting/monoscript/fileName/OutputResolutionPropertyDrawer.cs: 0e33ffdf424417a2e685685cfc04d4b1 -> 
+  custom:scripting/monoscript/fileName/EnumHelper.cs: 117b5609cc2a1ae41785cd0c8767815f -> 
+  custom:scripting/monoscript/fileName/OutputPath.cs: ee51fcffcd8929d224a5e3fb152d5f62 -> 
+  custom:scripting/monoscript/fileName/FileNameGeneratorDrawer.cs: a3ea71dec141084df9b7ffa19c11e2cb -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:scripting/monoscript/fileName/RecorderPreferencesWindowGUIScope.cs: 7a2eba6fcb6829ea8b200991a02c9c06 -> 
+  custom:scripting/monoscript/fileName/AspectRatio.cs: 18e3efa554f8258b676d4de53e38b642 -> 
+  custom:scripting/monoscript/fileName/CameraInputSettings.cs: 6738f6dd994f658d2cbf6f5f3ba05a0e -> 
+  custom:scripting/monoscript/fileName/RefHandle.cs: 90647cc400823b41df847a6cbfc29026 -> 
+  custom:scripting/monoscript/fileName/CameraCapture.cs: c6dcba1380d9a4fa09f4e36182a45a73 -> 
+  custom:scripting/monoscript/fileName/RecorderControllerSettings.cs: 989e0caa64af9b76551d4ff6bd15f598 -> 
+  custom:scripting/monoscript/fileName/TargetedPropertyDrawer.cs: 90647cc400823b41df847a6cbfc29026 -> 
+  custom:scripting/monoscript/fileName/MovieRecorderSettings.cs: 02a667a67b113b1f65e3fcadcc882513 -> 
+  custom:scripting/monoscript/fileName/RenderTextureInputSettings.cs: ebca820667a63031a7597db85d26451a -> 
+  custom:scripting/monoscript/fileName/ImageRecorderEditor.cs: d3134ae4c1dfd8e056bace11130b7692 -> 
+  custom:scripting/monoscript/fileName/ProResEncoderSettings.cs: 4aca03881946a7fe9acacf199434009e -> 
+  custom:scripting/monoscript/fileName/_FrameRequestComponent.cs: b34f171daaafc65da55ea68e2ed89f2b -> 
+  custom:scripting/monoscript/fileName/RenderTextureInput.cs: 5dea77837ae3c82bb14643cd82dc06dc -> 
+  custom:scripting/monoscript/fileName/RecorderAnalytics.cs: 0fa40093f6ac3fe75e92d746d563e5ee -> 
+  custom:scripting/monoscript/fileName/MP4RecorderSettingsEditor.cs: 68a64b16a7961d71fa7286fd1f782e9b -> 
+  custom:scripting/monoscript/fileName/RecorderBindingsEditor.cs: f7451a0e1cea6404b2976d2b2c42e273 -> 
+  custom:scripting/monoscript/fileName/BaseRenderTextureInput.cs: 5dc13661a5a0dca5d09ca211933a44e2 -> 
+  custom:scripting/monoscript/fileName/StatusBarHelper.cs: da04a6ed046f8a62f416d5d3ea415bef -> 
+  custom:scripting/precompiled-assembly-types:Unity.Recorder: bd5378c99f6216e06dd6e2c2a60a86a4 -> 
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:scripting/monoscript/fileName/Camera360InputSettings.cs: 3d5eaf1cb3a9df6f9d1d52f3c3018c46 -> 
+  custom:scripting/monoscript/fileName/PNGRecorderSettingsEditor.cs: 4970e6657bb34f7efc2c7d8168c7358b -> 
+  custom:scripting/monoscript/fileName/ImageHeightSelector.cs: d1a7972bf1d79d90f09ab23c718afe39 -> 
+  custom:scripting/monoscript/fileName/AnimationInputSettings.cs: d64a99ebbd13660e9264cb4111ab9832 -> 
+  custom:scripting/monoscript/fileName/MP4RecorderSettings.cs: 551f5535c05b86d6ee91684eced14987 -> 
+  custom:scripting/monoscript/fileName/RecorderPreferencesSettings.cs: 761b0a55fc5e50239a1d0c4bfc968274 -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:scripting/monoscript/fileName/RecorderSettingsPrefsEditor.cs: ba9e697f1d269c2c960a41bc543fa408 -> 
+  custom:scripting/monoscript/fileName/ProResWrapper.cs: 712515ef615766c98115c6a20d85d6c8 -> 
+  custom:scripting/monoscript/fileName/RecordModePropertyDrawer.cs: 165332db07362bbcab2d8dc6d1e1dfda -> 
+  custom:scripting/monoscript/fileName/ImageInputSettings.cs: 98a2aedd167d40f01804b04845eeaf15 -> 
+  custom:scripting/monoscript/fileName/SerializableObjHelper.cs: f19f181f3f05e8e393225dd7030fb66a -> 
+  custom:scripting/monoscript/fileName/InputPropertyDrawer.cs: 90647cc400823b41df847a6cbfc29026 -> 
+  custom:scripting/monoscript/fileName/AudioInputSettings.cs: a2c930fca1dd5e27705fbacf39727bb4 -> 
+  custom:scripting/monoscript/fileName/InputSettings.cs: 35c56ce5488c6b464726305dcbd33b3d -> 
+  custom:scripting/monoscript/fileName/RecorderEditor.cs: 736e59ba52eea987abc47f36a836e575 -> 
+  custom:scripting/monoscript/fileName/AudioRecorderSettings.cs: 0b00f2c93558486cc61a06f270f43fea -> 
+  custom:scripting/monoscript/fileName/RecordersInventory.cs: fb714c8df18f9b7fc7f3361f604ae3dc -> 
+  custom:scripting/monoscript/fileName/BaseFCRecorderSettings.cs: fab928553cedb8703ac192d6cf7b6294 -> 
+  custom:scripting/monoscript/fileName/AOVRecorderSettings.cs: cdc731153cd2f1f739300a28ea6a6608 -> 
+  custom:scripting/monoscript/fileName/EXRCompressionTypeDrawer.cs: 301cb614ecf84a4dab346c5f76ea2016 -> 
+  custom:scripting/monoscript/fileName/AOVRecorder.cs: c53e83f1863b3ea80b6df3885cdb8c82 -> 
+  custom:scripting/monoscript/fileName/IEncoderSettings.cs: c7d04fadacf538db841606cc656ae724 -> 
+  custom:scripting/monoscript/fileName/ShutterProfileTypePropertyDrawer.cs: 18a32c647eca27716eabcb5a44f00e32 -> 
+  custom:scripting/monoscript/fileName/MovieRecorderEditor.cs: eb00ddb8a76b8dfb7c88b7826a49d38b -> 
+  custom:scripting/monoscript/fileName/RenderTextureInputSettingsPropertyDrawer.cs: 809602b52454cd1e6229756218a8f453 -> 
+  custom:scripting/monoscript/fileName/RecorderPlayableBehaviour.cs: 80165a21f4cd0dda690f708a19d389bd -> 
+  custom:scripting/monoscript/fileName/GifEncoderSettingsPropertyDrawer.cs: b36c9a7eaaefccda514b23d7e14761ca -> 
+  custom:scripting/monoscript/fileName/PNGRecorder.cs: 08fd40f88cb6b18c96882f263639f57d -> 
+  custom:scripting/monoscript/fileName/CameraInputSettingsPropertyDrawer.cs: 91928abf1abf88be098cb088d896aec5 -> 
+  custom:scripting/monoscript/fileName/AudioRecorderEditor.cs: 565168dec291afe3fa470657cfc2c123 -> 
+  custom:scripting/monoscript/fileName/AOVRecorderEditor.cs: 5ca53ccd6d7645709639507726114395 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:scripting/monoscript/fileName/RecordingSession.cs: f3ad08157c278a036224ca395f350890 -> 
+  custom:scripting/monoscript/fileName/GameViewSize.cs: f6128a6515fcafce6db32fcdfa107254 -> 
+  custom:scripting/monoscript/fileName/UnityHelpers.cs: b3e077029b574be508585124a9d839ef -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:scripting/monoscript/fileName/GIFRecorder.cs: c00ece885699fb9084deaccd3eb27518 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:scripting/monoscript/fileName/EXRRecorder.cs: 3f576ce8ddd959d51a4d7ba1999ecdbb -> 
+  custom:scripting/monoscript/fileName/RenderTextureSampler.cs: 1a7b9abab9548e1054dc40d6e2fa0270 -> 
+  custom:scripting/monoscript/fileName/GifEncoder.cs: 40f336d5c5042a8a04556b4c5804a538 -> 
+  custom:scripting/monoscript/fileName/WEBMRecorder.cs: 391b6b920cfbc02401ea522620320c93 -> 
+  custom:scripting/monoscript/fileName/GenericRecorder.cs: 90647cc400823b41df847a6cbfc29026 -> 
+  custom:scripting/monoscript/fileName/ImageInputSelector.cs: f55822da877594150873922341be92b6 -> 
+  custom:scripting/monoscript/fileName/AnimationRecorderSettingsEditor.cs: db1294bf3d48be44b6e4b2f2cc100b02 -> 
+  custom:scripting/monoscript/fileName/RecorderTrack.cs: fac9638ece7eb7daaa1302fa170613fd -> 
+  custom:scripting/monoscript/fileName/InputSettingsSelector.cs: 499a4ec92267406782b5c4f3472d53b9 -> 
+  custom:scripting/monoscript/fileName/FileNameGenerator.cs: 5c8b6eb5291c3311189e0dfadac99363 -> 
+  custom:scripting/monoscript/fileName/RecorderItem.cs: b62d2fcb9547a248575727d8a1646db8 -> 
+  custom:scripting/monoscript/fileName/TextureFlipper.cs: 825b503b2ddab9cbd8ebbf3038075092 -> 
+  custom:scripting/monoscript/fileName/AccumulationSettings.cs: fb962f0c2333934b681b167574f5e1cd -> 
+  custom:scripting/monoscript/fileName/Camera360InputPropertyDrawer.cs: af647a2fe91bec98139246321cac865d -> 
+  custom:scripting/monoscript/fileName/RecorderClipEditor.cs: 947ad5ff1f968d7fc40767d187070964 -> 
+  custom:scripting/monoscript/fileName/EXRRecorderSettingsEditor.cs: c520a04c5f01331f2c8800e289ef6d6f -> 
+  custom:scripting/monoscript/fileName/CoreEncoder.cs: dfaed86e82ad12e6a2b6740a0fb35820 -> 
+  custom:scripting/monoscript/fileName/PNGRecorderSettings.cs: 79a421225358808ff14dd88c0355d1b6 -> 
+  custom:scripting/monoscript/fileName/AspectRatioPropertyDrawer.cs: 9f18568574138839573389bde3e660a7 -> 
+  custom:scripting/monoscript/fileName/ProResEncoder.cs: b375bf2d41e3d89081c3f2d1a0823bf3 -> 
+  custom:scripting/monoscript/fileName/CameraInput.cs: bf7e0df3caf9e500f6d1c98c99e165ba -> 
+  custom:scripting/monoscript/fileName/RecorderSettings.cs: bc3ef26ac157af28e5460886c0d5ef2e -> 
+  custom:scripting/monoscript/fileName/RecorderClipTimelineEditor.cs: 2995d9f50ebc9245c6e9bd75c56415fb -> 
+  custom:scripting/monoscript/fileName/EncoderSettingsAttribute.cs: 8352396dc11cff58c65c429fdb4fc67e -> 
+  custom:scripting/monoscript/fileName/MP4Recorder.cs: af531c4e1f6d23547da08837eb16b729 -> 
+  custom:scripting/monoscript/fileName/EncoderTypeUtilities.cs: a12c4c78a6cd4fb6b93180d59ad77be8 -> 
+  custom:scripting/monoscript/fileName/PooledBufferAsyncGPUReadback.cs: 2a4e50c5dda177306c9ec935763c4378 -> 
+  custom:scripting/monoscript/fileName/AnimationRecorder.cs: f749a4250195b5467bbf05e3a976b59f -> 
+  custom:scripting/precompiled-assembly-types:Unity.Recorder.Base: 3fec19fdf10e3518c41e41a932f2042f -> 
+  custom:scripting/monoscript/fileName/AnimationRecorderSettings.cs: 5cfb1544a40f93fe0ea879bb1361c877 -> 
+  custom:scripting/monoscript/fileName/RenderTextureSamplerSettings.cs: 68adab84706346f2ecbdfd649ca9cf61 -> 
+  custom:scripting/monoscript/fileName/RecordingContext.cs: af9af1e8b283703482ba133924b5585a -> 
+  custom:scripting/monoscript/fileName/RecorderSelector.cs: c3cd2caacd181d6eff54dc260c4a1ffb -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:scripting/monoscript/fileName/RecorderInput.cs: 88fd8d8fd71b34ed7298a01f6c2d2e40 -> 
+  custom:scripting/monoscript/fileName/RenderTextureSamplerPropertyDrawer.cs: b541817d9cc9b1341d2ddfa8823b718d -> 
+  custom:scripting/monoscript/fileName/RecorderSettingsAttribute.cs: ddd228b25da7ba2ac10d13e1efacc875 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/OutputPathDrawer.cs: cffc34c1be094e6caeb13ff3b26ca679 -> 
+  custom:scripting/monoscript/fileName/EditorVersionsHelper.cs: 3ad9098caeeff0295dba8c0911f5333a -> 
+  custom:scripting/monoscript/fileName/SettingAsset.cs: 7c3790954696ae83d71055079b387931 -> 
+  custom:scripting/monoscript/fileName/OutputResolution.cs: 31c632d97e9a69bcc2ef10f6feb5bf62 -> 
+  custom:scripting/monoscript/fileName/AccumulationSettingsPropertyDrawer.cs: bfc920db0de3c29c2967e88aac1c1027 -> 
+  custom:scripting/monoscript/fileName/AnimationInputSettingsPropertyDrawer.cs: ebe1771fecebe7a93badf6354f59c990 -> 
+  custom:scripting/monoscript/fileName/CoreEncoderSettings.cs: 2b5db1db3c1fa7de4175a7e143de3ce5 -> 
+  custom:scripting/monoscript/fileName/VisualListItem.cs: 90647cc400823b41df847a6cbfc29026 -> 
+  custom:scripting/monoscript/fileName/FrameRateProperyDrawer.cs: c478c798f5354f66af45b380be0629f9 -> 
+  custom:scripting/monoscript/fileName/InputSettingsSelectorDrawer.cs: bca46dd5b59e2f574c94bef4cdb878fb -> 
+  custom:scripting/monoscript/fileName/RecorderWindow.cs: 553a30d64d5ef1dcad6b00b4eeeb3829 -> 
+  custom:scripting/monoscript/fileName/AOVCameraInputSettings.cs: 4d2fdf1142ce53d73cb43d39944ba516 -> 
+  custom:scripting/monoscript/fileName/EnumProperyDrawer.cs: 90647cc400823b41df847a6cbfc29026 -> 
+  custom:scripting/monoscript/fileName/AOVImageInputSelector.cs: b741d8d3a7cbb503c5bdf23d7e6792db -> 
+  custom:scripting/monoscript/fileName/CoreEncoderSettingsPropertyDrawer.cs: c8bdf3420d844fd4604c0d0cf3815355 -> 
+  custom:scripting/monoscript/fileName/GifEncoderSettings.cs: 812ca6afdf48b830953d76adab9d4030 -> 
+  custom:scripting/monoscript/fileName/GIFRecorderSettingsEditor.cs: 4d0f46bcf58d188895fabae5334995ae -> 
+  custom:scripting/monoscript/fileName/IEncoder.cs: 007c2ef621b0d92b5a7a6bae91d26090 -> 
+  custom:scripting/monoscript/fileName/RecorderOptions.cs: 74782d297e80d8f56c0e05a7cde4e51d -> 
+  custom:scripting/precompiled-assembly-types:Unity.Recorder.Editor: cd22b836ef1ca10e7d8c91c9be46b4bf -> 
+  custom:scripting/monoscript/fileName/ProResEncoderSettingsPropertyDrawer.cs: 68c25e6d4459336217d4b9e22eb707b4 -> 
+  custom:scripting/monoscript/fileName/ImageRecorder.cs: b804c29bfc59a61db184c1d275fe4101 -> 
+  custom:scripting/monoscript/fileName/EditableLabel.cs: 4f8fa2c6092744ed6607a411e3f617c0 -> 
+  custom:scripting/monoscript/fileName/GameViewInput.cs: 596e7ffa2d11b2002176644af3247ea6 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/SerializedDictionnary.cs: 90647cc400823b41df847a6cbfc29026 -> 
+  custom:scripting/monoscript/fileName/HammersleySequence.cs: b06601f044912976f668045b7d4c79a8 -> 
+  custom:scripting/monoscript/fileName/_RecorderComponent.cs: 8c268d1df4e18643d83ea9c6eeba2d9f -> 
+  custom:scripting/precompiled-assembly-types:Assembly-CSharp: a7a941b1de51df51a182f1ec2edd2781 -> defebb914bce85679585d705a2702bc4
+  custom:scripting/monoscript/fileName/IAccumulation.cs: 38dee62d444423165276e3254554d005 -> 
+  custom:scripting/monoscript/fileName/RecorderController.cs: 5760bd2995080b8d0d9d9e88ab8933c6 -> 
+  custom:scripting/monoscript/fileName/EXRRecorderSettings.cs: bf113df492cb5b25e11ec144a73c2f74 -> 
+========================================================================
+Received Import Request.
+  Time since last request: 125.127944 seconds.
+  path: Assets/Palette/Palette.prefab
+  artifactKey: Guid(e92507a4945445843999092a10af1b25) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Palette/Palette.prefab using Guid(e92507a4945445843999092a10af1b25) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '448c7a33975038982ede2de635952fb6') in 1.023347 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 126
+========================================================================
+Received Prepare
+Caller must complete domain reload
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.354 seconds
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.974 seconds
+Domain Reload Profiling: 1327ms
+	BeginReloadAssembly (134ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (10ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (33ms)
+	RebuildCommonClasses (26ms)
+	RebuildNativeTypeToScriptingClass (9ms)
+	initialDomainReloadingComplete (21ms)
+	LoadAllAssembliesAndSetupDomain (163ms)
+		LoadAssemblies (217ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (11ms)
+			TypeCache.Refresh (5ms)
+				TypeCache.ScanAssembly (0ms)
+			ScanForSourceGeneratedMonoScriptInfo (0ms)
+			ResolveRequiredComponents (5ms)
+	FinalizeReload (974ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (474ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (6ms)
+			SetLoadedEditorAssemblies (6ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (78ms)
+			ProcessInitializeOnLoadAttributes (345ms)
+			ProcessInitializeOnLoadMethodAttributes (37ms)
+			AfterProcessingInitializeOnLoad (2ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (15ms)
+Refreshing native plugins compatible for Editor in 4.72 ms, found 7 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 4131 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 33 unused Assets / (0.5 MB). Loaded Objects now: 4640.
+Memory consumption went from 149.0 MB to 148.5 MB.
+Total: 4.550700 ms (FindLiveObjects: 0.511400 ms CreateObjectMapping: 0.235300 ms MarkObjects: 3.276500 ms  DeleteObjects: 0.526500 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:scripting/monoscript/fileName/WEBMRecorderSettingsEditor.cs: 5559c87f45d3b65fac8d5ac4ef5e81c8 -> 
+  custom:scripting/monoscript/fileName/UIElementHelper.cs: 9f9438adfe3361012ea6280d4cdb2df4 -> 
+  custom:scripting/monoscript/fileName/AOVCameraInput.cs: c23c8ce885672bc57e25263b3efd067a -> 
+  custom:scripting/monoscript/fileName/BaseTextureRecorder.cs: 90647cc400823b41df847a6cbfc29026 -> 
+  custom:scripting/monoscript/fileName/Recorder.cs: a7e319d512627774f8215ba0b76f0bcb -> 
+  custom:scripting/monoscript/fileName/AudioRecorder.cs: 89550121570f22445b4a1b28daea3cf9 -> 
+  custom:scripting/monoscript/fileName/PanelSplitter.cs: 5ff6c6e385b6b12ca322a9c92ac6f371 -> 
+  custom:scripting/monoscript/fileName/ImageRecorderSettings.cs: a7ab05fac9382c03607c40fe73956ed6 -> 
+  custom:scripting/monoscript/fileName/RecorderClip.cs: 897017f45cb3c30f306724d1fa17a8fe -> 
+  custom:scripting/monoscript/fileName/GIFRecorderSettings.cs: 979f88ae1e7731daed242ab2fdebbc0e -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:scripting/monoscript/fileName/MovieRecorder.cs: 024785cf83e1399f425b2aa115d22e2b -> 
+  custom:scripting/monoscript/fileName/RecorderControllerSettingsPresetEditor.cs: 49aed206ae65ed5ac6b420f7104cd52d -> 
+  custom:scripting/monoscript/fileName/AudioInput.cs: 499e96d8f0b35d362bd956c0975bb873 -> 
+  custom:scripting/monoscript/fileName/WEBMRecorderSettings.cs: c176c43abbe456aeea55c2aef862801b -> 
+  custom:scripting/monoscript/fileName/RecorderControllerSettingsPreset.cs: 78b391c1384ac60213ef58d50e78d553 -> 
+  custom:scripting/monoscript/fileName/GameViewInputSettings.cs: a7ae22123f532f5bbcb39c654c998b57 -> 
+  custom:scripting/monoscript/fileName/GameViewInputPropertyDrawer.cs: ae2c8a99c5e33d3d1ffc8232415130e8 -> 
+  custom:scripting/monoscript/fileName/Camera360Input.cs: dc473b118c57e0734b0cd3476e333c06 -> 
+  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
+  custom:scripting/monoscript/fileName/RecorderPreferencesSettingsProvider.cs: d92d314b87f7c2170e267636ebf38224 -> 
+  custom:scripting/monoscript/fileName/RecorderBindings.cs: ac25db5b587307cfea909607f62e5641 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:scripting/monoscript/fileName/GIFWrapper.cs: 6ef8898a12699129e8f81f06a649cad1 -> 
+  custom:scripting/monoscript/fileName/SceneHook.cs: 80fa8928b499d44515dd60e0bc895128 -> 
+  custom:scripting/monoscript/fileName/AnimationInput.cs: e810137278708a698c5ccddaeb1a1e64 -> 
+  custom:scripting/monoscript/fileName/OutputResolutionPropertyDrawer.cs: 0e33ffdf424417a2e685685cfc04d4b1 -> 
+  custom:scripting/monoscript/fileName/EnumHelper.cs: 117b5609cc2a1ae41785cd0c8767815f -> 
+  custom:scripting/monoscript/fileName/OutputPath.cs: ee51fcffcd8929d224a5e3fb152d5f62 -> 
+  custom:scripting/monoscript/fileName/FileNameGeneratorDrawer.cs: a3ea71dec141084df9b7ffa19c11e2cb -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:scripting/monoscript/fileName/RecorderPreferencesWindowGUIScope.cs: 7a2eba6fcb6829ea8b200991a02c9c06 -> 
+  custom:scripting/monoscript/fileName/AspectRatio.cs: 18e3efa554f8258b676d4de53e38b642 -> 
+  custom:scripting/monoscript/fileName/CameraInputSettings.cs: 6738f6dd994f658d2cbf6f5f3ba05a0e -> 
+  custom:scripting/monoscript/fileName/RefHandle.cs: 90647cc400823b41df847a6cbfc29026 -> 
+  custom:scripting/monoscript/fileName/CameraCapture.cs: c6dcba1380d9a4fa09f4e36182a45a73 -> 
+  custom:scripting/monoscript/fileName/RecorderControllerSettings.cs: 989e0caa64af9b76551d4ff6bd15f598 -> 
+  custom:scripting/monoscript/fileName/TargetedPropertyDrawer.cs: 90647cc400823b41df847a6cbfc29026 -> 
+  custom:scripting/monoscript/fileName/MovieRecorderSettings.cs: 02a667a67b113b1f65e3fcadcc882513 -> 
+  custom:scripting/monoscript/fileName/RenderTextureInputSettings.cs: ebca820667a63031a7597db85d26451a -> 
+  custom:scripting/monoscript/fileName/ImageRecorderEditor.cs: d3134ae4c1dfd8e056bace11130b7692 -> 
+  custom:scripting/monoscript/fileName/ProResEncoderSettings.cs: 4aca03881946a7fe9acacf199434009e -> 
+  custom:scripting/monoscript/fileName/_FrameRequestComponent.cs: b34f171daaafc65da55ea68e2ed89f2b -> 
+  custom:scripting/monoscript/fileName/RenderTextureInput.cs: 5dea77837ae3c82bb14643cd82dc06dc -> 
+  custom:scripting/monoscript/fileName/RecorderAnalytics.cs: 0fa40093f6ac3fe75e92d746d563e5ee -> 
+  custom:scripting/monoscript/fileName/MP4RecorderSettingsEditor.cs: 68a64b16a7961d71fa7286fd1f782e9b -> 
+  custom:scripting/monoscript/fileName/RecorderBindingsEditor.cs: f7451a0e1cea6404b2976d2b2c42e273 -> 
+  custom:scripting/monoscript/fileName/BaseRenderTextureInput.cs: 5dc13661a5a0dca5d09ca211933a44e2 -> 
+  custom:scripting/monoscript/fileName/StatusBarHelper.cs: da04a6ed046f8a62f416d5d3ea415bef -> 
+  custom:scripting/precompiled-assembly-types:Unity.Recorder: bd5378c99f6216e06dd6e2c2a60a86a4 -> 
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:scripting/monoscript/fileName/Camera360InputSettings.cs: 3d5eaf1cb3a9df6f9d1d52f3c3018c46 -> 
+  custom:scripting/monoscript/fileName/PNGRecorderSettingsEditor.cs: 4970e6657bb34f7efc2c7d8168c7358b -> 
+  custom:scripting/monoscript/fileName/ImageHeightSelector.cs: d1a7972bf1d79d90f09ab23c718afe39 -> 
+  custom:scripting/monoscript/fileName/AnimationInputSettings.cs: d64a99ebbd13660e9264cb4111ab9832 -> 
+  custom:scripting/monoscript/fileName/MP4RecorderSettings.cs: 551f5535c05b86d6ee91684eced14987 -> 
+  custom:scripting/monoscript/fileName/RecorderPreferencesSettings.cs: 761b0a55fc5e50239a1d0c4bfc968274 -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:scripting/monoscript/fileName/RecorderSettingsPrefsEditor.cs: ba9e697f1d269c2c960a41bc543fa408 -> 
+  custom:scripting/monoscript/fileName/ProResWrapper.cs: 712515ef615766c98115c6a20d85d6c8 -> 
+  custom:scripting/monoscript/fileName/RecordModePropertyDrawer.cs: 165332db07362bbcab2d8dc6d1e1dfda -> 
+  custom:scripting/monoscript/fileName/ImageInputSettings.cs: 98a2aedd167d40f01804b04845eeaf15 -> 
+  custom:scripting/monoscript/fileName/SerializableObjHelper.cs: f19f181f3f05e8e393225dd7030fb66a -> 
+  custom:scripting/monoscript/fileName/InputPropertyDrawer.cs: 90647cc400823b41df847a6cbfc29026 -> 
+  custom:scripting/monoscript/fileName/AudioInputSettings.cs: a2c930fca1dd5e27705fbacf39727bb4 -> 
+  custom:scripting/monoscript/fileName/InputSettings.cs: 35c56ce5488c6b464726305dcbd33b3d -> 
+  custom:scripting/monoscript/fileName/RecorderEditor.cs: 736e59ba52eea987abc47f36a836e575 -> 
+  custom:scripting/monoscript/fileName/AudioRecorderSettings.cs: 0b00f2c93558486cc61a06f270f43fea -> 
+  custom:scripting/monoscript/fileName/RecordersInventory.cs: fb714c8df18f9b7fc7f3361f604ae3dc -> 
+  custom:scripting/monoscript/fileName/BaseFCRecorderSettings.cs: fab928553cedb8703ac192d6cf7b6294 -> 
+  custom:scripting/monoscript/fileName/AOVRecorderSettings.cs: cdc731153cd2f1f739300a28ea6a6608 -> 
+  custom:scripting/monoscript/fileName/EXRCompressionTypeDrawer.cs: 301cb614ecf84a4dab346c5f76ea2016 -> 
+  custom:scripting/monoscript/fileName/AOVRecorder.cs: c53e83f1863b3ea80b6df3885cdb8c82 -> 
+  custom:scripting/monoscript/fileName/IEncoderSettings.cs: c7d04fadacf538db841606cc656ae724 -> 
+  custom:scripting/monoscript/fileName/ShutterProfileTypePropertyDrawer.cs: 18a32c647eca27716eabcb5a44f00e32 -> 
+  custom:scripting/monoscript/fileName/MovieRecorderEditor.cs: eb00ddb8a76b8dfb7c88b7826a49d38b -> 
+  custom:scripting/monoscript/fileName/RenderTextureInputSettingsPropertyDrawer.cs: 809602b52454cd1e6229756218a8f453 -> 
+  custom:scripting/monoscript/fileName/RecorderPlayableBehaviour.cs: 80165a21f4cd0dda690f708a19d389bd -> 
+  custom:scripting/monoscript/fileName/GifEncoderSettingsPropertyDrawer.cs: b36c9a7eaaefccda514b23d7e14761ca -> 
+  custom:scripting/monoscript/fileName/PNGRecorder.cs: 08fd40f88cb6b18c96882f263639f57d -> 
+  custom:scripting/monoscript/fileName/CameraInputSettingsPropertyDrawer.cs: 91928abf1abf88be098cb088d896aec5 -> 
+  custom:scripting/monoscript/fileName/AudioRecorderEditor.cs: 565168dec291afe3fa470657cfc2c123 -> 
+  custom:scripting/monoscript/fileName/AOVRecorderEditor.cs: 5ca53ccd6d7645709639507726114395 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:scripting/monoscript/fileName/RecordingSession.cs: f3ad08157c278a036224ca395f350890 -> 
+  custom:scripting/monoscript/fileName/GameViewSize.cs: f6128a6515fcafce6db32fcdfa107254 -> 
+  custom:scripting/monoscript/fileName/UnityHelpers.cs: b3e077029b574be508585124a9d839ef -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:scripting/monoscript/fileName/GIFRecorder.cs: c00ece885699fb9084deaccd3eb27518 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:scripting/monoscript/fileName/EXRRecorder.cs: 3f576ce8ddd959d51a4d7ba1999ecdbb -> 
+  custom:scripting/monoscript/fileName/RenderTextureSampler.cs: 1a7b9abab9548e1054dc40d6e2fa0270 -> 
+  custom:scripting/monoscript/fileName/GifEncoder.cs: 40f336d5c5042a8a04556b4c5804a538 -> 
+  custom:scripting/monoscript/fileName/WEBMRecorder.cs: 391b6b920cfbc02401ea522620320c93 -> 
+  custom:scripting/monoscript/fileName/GenericRecorder.cs: 90647cc400823b41df847a6cbfc29026 -> 
+  custom:scripting/monoscript/fileName/ImageInputSelector.cs: f55822da877594150873922341be92b6 -> 
+  custom:scripting/monoscript/fileName/AnimationRecorderSettingsEditor.cs: db1294bf3d48be44b6e4b2f2cc100b02 -> 
+  custom:scripting/monoscript/fileName/RecorderTrack.cs: fac9638ece7eb7daaa1302fa170613fd -> 
+  custom:scripting/monoscript/fileName/InputSettingsSelector.cs: 499a4ec92267406782b5c4f3472d53b9 -> 
+  custom:scripting/monoscript/fileName/FileNameGenerator.cs: 5c8b6eb5291c3311189e0dfadac99363 -> 
+  custom:scripting/monoscript/fileName/RecorderItem.cs: b62d2fcb9547a248575727d8a1646db8 -> 
+  custom:scripting/monoscript/fileName/TextureFlipper.cs: 825b503b2ddab9cbd8ebbf3038075092 -> 
+  custom:scripting/monoscript/fileName/AccumulationSettings.cs: fb962f0c2333934b681b167574f5e1cd -> 
+  custom:scripting/monoscript/fileName/Camera360InputPropertyDrawer.cs: af647a2fe91bec98139246321cac865d -> 
+  custom:scripting/monoscript/fileName/RecorderClipEditor.cs: 947ad5ff1f968d7fc40767d187070964 -> 
+  custom:scripting/monoscript/fileName/EXRRecorderSettingsEditor.cs: c520a04c5f01331f2c8800e289ef6d6f -> 
+  custom:scripting/monoscript/fileName/CoreEncoder.cs: dfaed86e82ad12e6a2b6740a0fb35820 -> 
+  custom:scripting/monoscript/fileName/PNGRecorderSettings.cs: 79a421225358808ff14dd88c0355d1b6 -> 
+  custom:scripting/monoscript/fileName/AspectRatioPropertyDrawer.cs: 9f18568574138839573389bde3e660a7 -> 
+  custom:scripting/monoscript/fileName/ProResEncoder.cs: b375bf2d41e3d89081c3f2d1a0823bf3 -> 
+  custom:scripting/monoscript/fileName/CameraInput.cs: bf7e0df3caf9e500f6d1c98c99e165ba -> 
+  custom:scripting/monoscript/fileName/RecorderSettings.cs: bc3ef26ac157af28e5460886c0d5ef2e -> 
+  custom:scripting/monoscript/fileName/RecorderClipTimelineEditor.cs: 2995d9f50ebc9245c6e9bd75c56415fb -> 
+  custom:scripting/monoscript/fileName/EncoderSettingsAttribute.cs: 8352396dc11cff58c65c429fdb4fc67e -> 
+  custom:scripting/monoscript/fileName/MP4Recorder.cs: af531c4e1f6d23547da08837eb16b729 -> 
+  custom:scripting/monoscript/fileName/EncoderTypeUtilities.cs: a12c4c78a6cd4fb6b93180d59ad77be8 -> 
+  custom:scripting/monoscript/fileName/PooledBufferAsyncGPUReadback.cs: 2a4e50c5dda177306c9ec935763c4378 -> 
+  custom:scripting/monoscript/fileName/AnimationRecorder.cs: f749a4250195b5467bbf05e3a976b59f -> 
+  custom:scripting/precompiled-assembly-types:Unity.Recorder.Base: 3fec19fdf10e3518c41e41a932f2042f -> 
+  custom:scripting/monoscript/fileName/AnimationRecorderSettings.cs: 5cfb1544a40f93fe0ea879bb1361c877 -> 
+  custom:scripting/monoscript/fileName/RenderTextureSamplerSettings.cs: 68adab84706346f2ecbdfd649ca9cf61 -> 
+  custom:scripting/monoscript/fileName/RecordingContext.cs: af9af1e8b283703482ba133924b5585a -> 
+  custom:scripting/monoscript/fileName/RecorderSelector.cs: c3cd2caacd181d6eff54dc260c4a1ffb -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:scripting/monoscript/fileName/RecorderInput.cs: 88fd8d8fd71b34ed7298a01f6c2d2e40 -> 
+  custom:scripting/monoscript/fileName/RenderTextureSamplerPropertyDrawer.cs: b541817d9cc9b1341d2ddfa8823b718d -> 
+  custom:scripting/monoscript/fileName/RecorderSettingsAttribute.cs: ddd228b25da7ba2ac10d13e1efacc875 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/OutputPathDrawer.cs: cffc34c1be094e6caeb13ff3b26ca679 -> 
+  custom:scripting/monoscript/fileName/EditorVersionsHelper.cs: 3ad9098caeeff0295dba8c0911f5333a -> 
+  custom:scripting/monoscript/fileName/SettingAsset.cs: 7c3790954696ae83d71055079b387931 -> 
+  custom:scripting/monoscript/fileName/OutputResolution.cs: 31c632d97e9a69bcc2ef10f6feb5bf62 -> 
+  custom:scripting/monoscript/fileName/AccumulationSettingsPropertyDrawer.cs: bfc920db0de3c29c2967e88aac1c1027 -> 
+  custom:scripting/monoscript/fileName/AnimationInputSettingsPropertyDrawer.cs: ebe1771fecebe7a93badf6354f59c990 -> 
+  custom:scripting/monoscript/fileName/CoreEncoderSettings.cs: 2b5db1db3c1fa7de4175a7e143de3ce5 -> 
+  custom:scripting/monoscript/fileName/VisualListItem.cs: 90647cc400823b41df847a6cbfc29026 -> 
+  custom:scripting/monoscript/fileName/FrameRateProperyDrawer.cs: c478c798f5354f66af45b380be0629f9 -> 
+  custom:scripting/monoscript/fileName/InputSettingsSelectorDrawer.cs: bca46dd5b59e2f574c94bef4cdb878fb -> 
+  custom:scripting/monoscript/fileName/RecorderWindow.cs: 553a30d64d5ef1dcad6b00b4eeeb3829 -> 
+  custom:scripting/monoscript/fileName/AOVCameraInputSettings.cs: 4d2fdf1142ce53d73cb43d39944ba516 -> 
+  custom:scripting/monoscript/fileName/EnumProperyDrawer.cs: 90647cc400823b41df847a6cbfc29026 -> 
+  custom:scripting/monoscript/fileName/AOVImageInputSelector.cs: b741d8d3a7cbb503c5bdf23d7e6792db -> 
+  custom:scripting/monoscript/fileName/CoreEncoderSettingsPropertyDrawer.cs: c8bdf3420d844fd4604c0d0cf3815355 -> 
+  custom:scripting/monoscript/fileName/GifEncoderSettings.cs: 812ca6afdf48b830953d76adab9d4030 -> 
+  custom:scripting/monoscript/fileName/GIFRecorderSettingsEditor.cs: 4d0f46bcf58d188895fabae5334995ae -> 
+  custom:scripting/monoscript/fileName/IEncoder.cs: 007c2ef621b0d92b5a7a6bae91d26090 -> 
+  custom:scripting/monoscript/fileName/RecorderOptions.cs: 74782d297e80d8f56c0e05a7cde4e51d -> 
+  custom:scripting/precompiled-assembly-types:Unity.Recorder.Editor: cd22b836ef1ca10e7d8c91c9be46b4bf -> 
+  custom:scripting/monoscript/fileName/ProResEncoderSettingsPropertyDrawer.cs: 68c25e6d4459336217d4b9e22eb707b4 -> 
+  custom:scripting/monoscript/fileName/ImageRecorder.cs: b804c29bfc59a61db184c1d275fe4101 -> 
+  custom:scripting/monoscript/fileName/EditableLabel.cs: 4f8fa2c6092744ed6607a411e3f617c0 -> 
+  custom:scripting/monoscript/fileName/GameViewInput.cs: 596e7ffa2d11b2002176644af3247ea6 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/SerializedDictionnary.cs: 90647cc400823b41df847a6cbfc29026 -> 
+  custom:scripting/monoscript/fileName/HammersleySequence.cs: b06601f044912976f668045b7d4c79a8 -> 
+  custom:scripting/monoscript/fileName/_RecorderComponent.cs: 8c268d1df4e18643d83ea9c6eeba2d9f -> 
+  custom:scripting/precompiled-assembly-types:Assembly-CSharp: a7a941b1de51df51a182f1ec2edd2781 -> defebb914bce85679585d705a2702bc4
+  custom:scripting/monoscript/fileName/IAccumulation.cs: 38dee62d444423165276e3254554d005 -> 
+  custom:scripting/monoscript/fileName/RecorderController.cs: 5760bd2995080b8d0d9d9e88ab8933c6 -> 
+  custom:scripting/monoscript/fileName/EXRRecorderSettings.cs: bf113df492cb5b25e11ec144a73c2f74 -> 
+========================================================================
+Received Import Request.
+  Time since last request: 11.956417 seconds.
+  path: Assets/Palette/Tiles/tileset-cave_0.asset
+  artifactKey: Guid(5cecb14ed26da6149aebaa5457165f3d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Palette/Tiles/tileset-cave_0.asset using Guid(5cecb14ed26da6149aebaa5457165f3d) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'e5143c06a57693bcab779b0e719fea6e') in 0.028462 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.032477 seconds.
+  path: Assets/Palette/Tiles/tileset-cave_2.asset
+  artifactKey: Guid(6cd5385431c4a2843a19d3f71b1a2fe0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Palette/Tiles/tileset-cave_2.asset using Guid(6cd5385431c4a2843a19d3f71b1a2fe0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '1d69d4fb9f0e4264bb05c428d14f60d2') in 0.002678 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Palette/Tiles/tileset-cave_3.asset
+  artifactKey: Guid(d3c9909a76886834da8fe0b798343009) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Palette/Tiles/tileset-cave_3.asset using Guid(d3c9909a76886834da8fe0b798343009) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'e30bbf11e53ab1ab3b3b802cd916ce7f') in 0.002492 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.002801 seconds.
+  path: Assets/Palette/Tiles/tileset-cave_6.asset
+  artifactKey: Guid(f8385d62df744fa43af8b88b087cbf8e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Palette/Tiles/tileset-cave_6.asset using Guid(f8385d62df744fa43af8b88b087cbf8e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'ef53ef7002e60f705f5ebf717f9e41ee') in 0.002791 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.008126 seconds.
+  path: Assets/Palette/Tiles/tileset-cave_10.asset
+  artifactKey: Guid(3b5e9f18ffaa93445af2b330bd8b08ca) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Palette/Tiles/tileset-cave_10.asset using Guid(3b5e9f18ffaa93445af2b330bd8b08ca) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '064627a285cc5640d7fca57eb9349660') in 0.002710 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Palette/Tiles/tileset-cave_8.asset
+  artifactKey: Guid(fa49527fb5b86844badb35487ac67cc2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Palette/Tiles/tileset-cave_8.asset using Guid(fa49527fb5b86844badb35487ac67cc2) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '39a58f00b474892cd8ee1f1b91ffe16d') in 0.002445 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/Palette/Tiles/tileset-cave_15.asset
+  artifactKey: Guid(da0a8fd23d845ec408de8338d4bf7730) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Palette/Tiles/tileset-cave_15.asset using Guid(da0a8fd23d845ec408de8338d4bf7730) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'cdd709e6ca3efad2b979f412e8ecb6d1') in 0.001712 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/Palette/Tiles/tileset-cave_11.asset
+  artifactKey: Guid(1ee6dc7a1fec57741980f6fdaeffb429) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Palette/Tiles/tileset-cave_11.asset using Guid(1ee6dc7a1fec57741980f6fdaeffb429) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '4fa360f0a5f9b91f72ac6b1bb20f5187') in 0.001569 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Palette/Tiles/tileset-cave_18.asset
+  artifactKey: Guid(1ad431bdbcb7b7f4397e54f1a872ec2c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Palette/Tiles/tileset-cave_18.asset using Guid(1ad431bdbcb7b7f4397e54f1a872ec2c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '5acb999f41ea5c79ab65ecdd28ff258b') in 0.001430 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000012 seconds.
+  path: Assets/Palette/Tiles/tileset-cave_26.asset
+  artifactKey: Guid(a385015fd712f16469316f06462c94bb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Palette/Tiles/tileset-cave_26.asset using Guid(a385015fd712f16469316f06462c94bb) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '794d60ca6ad2eb415b4a93bbeff5bfaf') in 0.001477 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000011 seconds.
+  path: Assets/Palette/Tiles/tileset-cave_29.asset
+  artifactKey: Guid(c597bfaea4da3eb45a8778bb5b1126dd) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Palette/Tiles/tileset-cave_29.asset using Guid(c597bfaea4da3eb45a8778bb5b1126dd) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'c4fd4c3f6ffbc8bc8f70d502225cf2a9') in 0.001468 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Palette/Tiles/tileset-cave_23.asset
+  artifactKey: Guid(3c9a33024d151434a9dddf5d18a342e4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Palette/Tiles/tileset-cave_23.asset using Guid(3c9a33024d151434a9dddf5d18a342e4) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'b95f8e3554f481015fa066f08c23bc49') in 0.001819 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000012 seconds.
+  path: Assets/Palette/Tiles/tileset-cave_32.asset
+  artifactKey: Guid(ead8e59e58472574cac7779d24c26c48) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Palette/Tiles/tileset-cave_32.asset using Guid(ead8e59e58472574cac7779d24c26c48) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'b02592acca57b04a4a34cce735f5445f') in 0.001736 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000012 seconds.
+  path: Assets/Palette/Tiles/tileset-cave_36.asset
+  artifactKey: Guid(ce12237f9fb052341b06049a389df72f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Palette/Tiles/tileset-cave_36.asset using Guid(ce12237f9fb052341b06049a389df72f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '8e3ad73c426502df2ae733c0ce8549d1') in 0.001627 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Palette/Tiles/tileset-cave_39.asset
+  artifactKey: Guid(673dd589ad3c4a9498dcf11332f85749) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Palette/Tiles/tileset-cave_39.asset using Guid(673dd589ad3c4a9498dcf11332f85749) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'bc03158b759bb5a23ad56c223098eb08') in 0.001367 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/Palette/Tiles/tileset-cave_42.asset
+  artifactKey: Guid(17de99aa9f7e6c4408b3eac9a6e48e7c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Palette/Tiles/tileset-cave_42.asset using Guid(17de99aa9f7e6c4408b3eac9a6e48e7c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '596bf9f105ccb6568cfd7a5850f520ff') in 0.001384 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000011 seconds.
+  path: Assets/Palette/Tiles/tileset-cave_35.asset
+  artifactKey: Guid(1e3a34a28745bbe48aa02800cd9bc12c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Palette/Tiles/tileset-cave_35.asset using Guid(1e3a34a28745bbe48aa02800cd9bc12c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'b1f8db895043ac7c5bb435c0896eafed') in 0.001295 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/Palette/Tiles/tileset-cave_49.asset
+  artifactKey: Guid(2392c2765f1b5864792e0c9218ba3ace) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Palette/Tiles/tileset-cave_49.asset using Guid(2392c2765f1b5864792e0c9218ba3ace) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'e33bf11634cb99d263cc8e3f403d258e') in 0.001288 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Palette/Tiles/tileset-cave_51.asset
+  artifactKey: Guid(c7882af2f400117499444838044f1feb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Palette/Tiles/tileset-cave_51.asset using Guid(c7882af2f400117499444838044f1feb) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'd3e3938069be6d38b55a6a15432f4699') in 0.001494 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000012 seconds.
+  path: Assets/Palette/Tiles/tileset-cave_46.asset
+  artifactKey: Guid(f6a22fc48c6a39d40be0ae00f1d7c777) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Palette/Tiles/tileset-cave_46.asset using Guid(f6a22fc48c6a39d40be0ae00f1d7c777) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '4e1aad46f34b217f8b950ea71324b03c') in 0.001990 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Palette/Tiles/tileset-cave_40.asset
+  artifactKey: Guid(3902d7d7a4ad50a4da9483b4d7bbe503) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Palette/Tiles/tileset-cave_40.asset using Guid(3902d7d7a4ad50a4da9483b4d7bbe503) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '49fd313b882d7e7dccbbd7dd77a0f04a') in 0.002233 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Palette/Tiles/tileset-cave_20.asset
+  artifactKey: Guid(a750c96bd03703d44a1c8ec0204f6092) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Palette/Tiles/tileset-cave_20.asset using Guid(a750c96bd03703d44a1c8ec0204f6092) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '35bcffcf7f2eb331a6b0c014d5f8638b') in 0.002116 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/Palette/Tiles/tileset-cave_21.asset
+  artifactKey: Guid(33fde8943e963fb47b5ebdd04dee702a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Palette/Tiles/tileset-cave_21.asset using Guid(33fde8943e963fb47b5ebdd04dee702a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '5632f69addc8a2bac1a9c207427c506a') in 0.001315 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Palette/Tiles/tileset-cave_37.asset
+  artifactKey: Guid(7a4c274e53c89404aa19ec291e35812b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Palette/Tiles/tileset-cave_37.asset using Guid(7a4c274e53c89404aa19ec291e35812b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'e536b3aa0b5ef253a5f3d6ce0a310840') in 0.001251 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000011 seconds.
+  path: Assets/Palette/Tiles/tileset-cave_17.asset
+  artifactKey: Guid(4f160373ead501846b80b382194fdd76) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Palette/Tiles/tileset-cave_17.asset using Guid(4f160373ead501846b80b382194fdd76) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'c84b90c65238de8774266208f25e9617') in 0.001209 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
+TcpMessagingSession - receive error: operation aborted. errorcode: 995, details: ќпераци€ ввода/вывода была прервана из-за завершени€ потока команд или по запросу приложени€.
+AssetImportWorker is now disconnected from the server
+Process exiting
+Exiting without the bug reporter. Application will terminate with return code 0
